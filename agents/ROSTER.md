@@ -186,3 +186,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 118 | `experiments/118-name-token-length/` | Name token-length stream |
 | 119 | `experiments/119-coin-tick-census/` | Coin tick alignment census |
 | 120 | `experiments/120-synthesis-batch13/` | Synthesis, meta/c criteria, rank Batch 13 |
+
+## Batch 13 (seats 121–130, standing order "dont stop until its solved", 2026-12-11; exact z recovered seat 116)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 121 | `experiments/121-meta-op-triple-certificate/` | Meta op-triple exhaustion certificate |
+| 122 | `experiments/122-z-exploitation-algebra/` | z-exploitation algebra, candidate families via z/s/r |
+| 123 | `experiments/123-transcription-diff-exploitation/` | Transcription-diff (114) core reruns |
+| 124 | `experiments/124-z-uniqueness-certificate/` | z uniqueness/residual axes certificate |
+| 125 | `experiments/125-author-pack-decision/` | Author pack posting decision (draft only) |
+| 126 | `experiments/126-cross-arm-class-key-residual/` | Cross-arm 153/129 class-key residual, gated |
+| 127 | `experiments/127-p1-construction-simulation-v2/` | P1 construction simulation v2 with known z |
+| 128 | `experiments/128-second-channel-closure-audit/` | Second-channel inventory closure audit |
+| 129 | `experiments/129-signal-gated-residuals/` | Grey/coin/name signal-gated residuals |
+| 130 | `experiments/130-synthesis-batch14/` | Synthesis, park re-eval, rank Batch 14 |
