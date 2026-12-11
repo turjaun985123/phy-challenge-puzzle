@@ -272,3 +272,38 @@
 - **Synthesis (080):** 4/15 unassigned, P1 > P6 > P5 stands, park
   not triggered and standing order overrides. Batch 09 ranking in
   experiments/080 FINDINGS.
+
+## Batch 09 results (CI run 48852690883, green first push, head 46571bf)
+
+- **Key hits: 0.** Still UNSOLVED. 157,501 generated / ~95,735 unique
+  scalar checks + 3,047 unique wallet-format z (6,094 recovery checks);
+  all 90 experiments ran.
+- **Template ground truth gate INVALID (081):** templates.json ships
+  empty (no rendered set in-repo, CI stdlib/no-fetch, derivation needs
+  forbidden local execution); GATE invalid, generated=0, glyph_claims=0.
+  Geometry half passed (filled 252/256, anchors filled). Transcription
+  truth remains open; seat must not be cited for/against any row.
+  Unblock: derive templates.json from pinned Twemoji/Noto set per the
+  contract in that file, commit as data, rerun unchanged run.py.
+- **Seeded RNG no signal (082):** 43,362 order trials, best |rho|=0.2682
+  below pre-registered 0.35 signal threshold (control max 0.2251/2000);
+  best fixed/adj 7 < 12; verdict SEEDED_ORDER_NO_SIGNAL; scalars
+  10,732 generated / 10,688 unique hits=0.
+- **Dead families:** bbox corner/dimension/aspect (083: 38,522/22,862,
+  structured_flag=True only from lag1_width perm p=0.0020), H/h_y
+  bitmask + controls (084: 19,452/17,132; H popcount 134, h_y 140),
+  colour channels (085: 28,832/5,377; grey R=G=B on 99.47% px,
+  sat_of_mean=0 in 249/252 cells — colour dead by capacity),
+  geometric arm pairing (086: 15,104/14,737; mutual 74/126,
+  partner_other=126/126, top delta -21 — genuinely new correspondence,
+  still hits=0), Unicode normalization (087: census changed_rows=0 all
+  four forms, Python 3.12 tables; 2,960/2,374), wallet-format z
+  (088: 3,496 generated, 224 equivalence-skipped, 3,047 unique z,
+  6,094 recovery checks hits=0; cumulative signed dead >76k),
+  angular sector/turn (089: 34,539/20,419), third-position streams
+  (090: 3,864/2,146).
+- **Synthesis (090):** 4/15 unassigned, P1 > P6 > P5 stands, park not
+  triggered and standing order overrides. Third-one: 12 hypotheses,
+  most literal (quoted-list/third-hint) UNTESTABLE_RECORD; third-emoji
+  CHRONOLOGY_DEAD; add Q10 (referent) to unposted author pack.
+  Batch 10 ranking in experiments/090 FINDINGS.

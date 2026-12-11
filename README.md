@@ -20,6 +20,8 @@ Batch 06 (CI 48836733640 green first push) added: H-y-coordinate, structural-bit
 Batch 08 (CI 48847537898 green; reds 48843992305 seat 072 recid, 48845989841 seat 075 count) added: codepoint-delta, BIP322 z, non-RGI repair, coord-16bit, CLDR keyword, modifier-position, author-census, mean-grey, H-selector depth3/arm and prefix-integral families dead (367,406 generated incl. seat 073 repair cross-product / ~123k unique); new author line "The third one helps as well." (referent open); CLDR coverage 253/256 exact. Key hits still 0.
 Batch 07 (CI 48840305795 green first push) added: exact Age/CLDR, alternate-order, centroid-residual, coin-interior, headline/date-parameter, generation-script, raw-view z, equivalence-graph, PNG filter/IDAT and H-selector families dead (85,539 generated / 69,332 unique); no independent second transcription exists; rows 9/52/244 not RGI as transcribed; all 2048 PNG scanlines use filter type 2. Key hits still 0.
 
+Batch 09 (CI 48852690883 green first push) added: seeded-RNG no-signal (43,362 trials), bbox/H-bitmask/colour/geometric-pairing/normalization (census 0 changed)/wallet-z (>76k signed variants)/angular/third-position families dead (157,501 generated / ~95.7k unique scalar + 3,047 z); template ground-truth gate INVALID (empty templates.json, no glyph claims — transcription truth still open). Key hits still 0.
+
 ## The one hard oracle
 
 Compressed pubkey recovered from the corrected signature:
