@@ -81,3 +81,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 048 | `experiments/048-swapped-phrase-spec/` | Swapped phrases as literal algorithm spec |
 | 049 | `experiments/049-author-corpus-style/` | kTimesG prior-challenge construction priors |
 | 050 | `experiments/050-synthesis-author-pack/` | Synthesis, author-question/park pack, rank Batch 06 |
+
+## Batch 06 (seats 051–060, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 051 | `experiments/051-h-y-coordinate/` | H y-coordinate scalars as k/d |
+| 052 | `experiments/052-structural-bitmask/` | Structural bitmask byte stream as k/d |
+| 053 | `experiments/053-novelty-bitstreams/` | Novelty/first-occurrence bitstreams as k/d |
+| 054 | `experiments/054-r-hash160-selectors/` | r/hash160 bytes as position selectors/pads |
+| 055 | `experiments/055-name-token-stream/` | Name-token dictionary-id stream as k/d |
+| 056 | `experiments/056-class-size-stream/` | Equivalence class-size stream as k/d |
+| 057 | `experiments/057-class-representative-stream/` | Class representative position stream as k/d |
+| 058 | `experiments/058-pgp-packet-selectors/` | PGP packet bytes as selectors/pads |
+| 059 | `experiments/059-transcription-adjudication/` | Full-256 transcription adjudication census |
+| 060 | `experiments/060-synthesis-batch07/` | Synthesis, park evaluation, rank Batch 07 |
