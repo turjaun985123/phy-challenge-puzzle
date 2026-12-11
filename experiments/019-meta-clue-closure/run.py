@@ -394,6 +394,8 @@ def add_candidate(label, data):
 
 def decode_score(raw):
     """(all_printable, english_score, has_dict_word_len>=4)"""
+    if not raw:
+        return False, -1, False
     printable = all(32 <= x < 127 for x in raw)
     if not printable:
         return False, -1, False
@@ -404,9 +406,15 @@ def decode_score(raw):
 
 
 def b64_try(frag, urlsafe=False):
+    # Length 1 mod 4 can never decode; return empty (counted as a failed
+    # attempt by callers) instead of raising binascii.Error. CI run
+    # 48825584416 died here on the 17-letter whole-string fragment.
     pad = "=" * (-len(frag) % 4)
     fn = base64.urlsafe_b64decode if urlsafe else base64.b64decode
-    return fn(frag + pad)
+    try:
+        return fn(frag + pad)
+    except Exception:
+        return b""
 
 
 frag_results = []   # (score, label, hex) for printable decodes
