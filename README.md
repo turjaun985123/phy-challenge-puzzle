@@ -24,6 +24,8 @@ Batch 09 (CI 48852690883 green first push) added: seeded-RNG no-signal (43,362 t
 Batch 10 (CI 48869482104 green; reds 48858911004/48861352489 seat 091 meta count, 48864285388 seat 093 permutation, 48866366662 seat 093 count) added: quoted context RECOVERED (seat 091, SMF wap2: "third one" = meta-clue phrase third step-clue; pages 3-7 census complete, author census 17, "This is a hint." follows c=d/k post); prior-script transfer/bitrev-Gray/matrix/name-rank/class-rep-glyph/ZWJ-segment/ink-coverage/three-artifact/prime-modulus families dead (143,589 generated / 122,378 unique). Key hits still 0.
 Batch 11 (CI 48876328033 green first push) added: meta steps/third-step/params, c-role core + sel9/arm/H, second-difference, ZWJ segment-head, edit-distance and recurrence-gap families dead in k/d/c roles (163,217 generated / 90,257 unique); phrase shape corrected to 6-8-3/17 letters; template gate still invalid with pinned licensed sources + rerun contract (seat 106). Key hits still 0.
 
+Batch 12 (CI 48884705933 green first push) added: **EXACT SIGNED TEXT RECOVERED** (seat 116 wap2 reconstruction, four blank-line joins, no trailing newline, recovers target pubkey — exact z known); second transcription diffed 246/256 identical (114, same author); c-role H-residue/meta interleavings/grey-entropy/token-length/cross-arm families dead (100,294 generated / 67,354 unique scalar + 5,211 z); coin tick gate fail, author pack v2 ready unposted. Key hits still 0.
+
 ## The one hard oracle
 
 Compressed pubkey recovered from the corrected signature:

@@ -366,3 +366,42 @@
   park not triggered, standing order overrides. Batch 12 ranking
   in experiments/110 FINDINGS (111 c-role H-selector/bitmask
   residue, 112 meta-letter arm interleavings first).
+
+## Batch 12 results (CI run 48884705933, green first push, head abf7bca; all 120 experiments ran, 22m15s)
+
+- **Key hits: 0. Still UNSOLVED** — but one major proven sub-result.
+  100,294 generated / 67,354 unique scalar checks + 5,211 unique z.
+- **EXACT SIGNED TEXT RECOVERED (116, PROVEN in CI):** wap2 OP
+  reconstruction; variant joins=1222 trail=0 recid=0 recovers target
+  pubkey `02425afd…6650eb`, hits=1 (z hit, not key). Four blank-line
+  joins (after `online`, after `minimal structure.`, after 17-`=`
+  separator, after `since 2022`), single LF inside first paragraph
+  after `online`, no trailing newline; headline/date line and final
+  sentence included. Exact `z` is now known: any found k yields d by
+  direct algebra, and P6 second-channel-z necessity is dead.
+  5,464 generated / 5,211 unique z / 10,422 recovery checks.
+- **Second transcription obtained (114):** SecretAdmirere's own
+  GitHub CSV (same author, NOT independent): 246/256 identical,
+  10 diffs (4 tone, 4 FE0F convention incl. sel9 row 171, pair
+  truncation at non-RGI 9/52/244, name-only); sel9/arm-A survive;
+  bounded re-run 2,804/1,122 hits=0. H rests on seat-002 FE0F
+  standardisation at row 171.
+- **Dead families:** c-role H-selector/bitmask residue (111:
+  44,292/28,278, c/-c/k/d all 0 — c-retirement criterion component
+  met), meta-letter arm interleavings (112: 11,496/9,105 k/d/c),
+  grey distinct/entropy (117: 16,632/10,436, cells 252/256),
+  name token-length (118: 18,054/17,636), cross-arm equivalence
+  offset (120: 1,552/777) — all hits=0.
+- **Measurement/pack seats:** adjudication sheet 16 rows/40 prompts
+  generated=0 (113, no glyph claims, no crops committed); author
+  pack v2 post-ready 12 entries/11 live/Q10 answered, generated=0,
+  NOT posted (115); coin tick census: no primary detector under
+  pre-registered rule, gate fail, attempts=0 (119) — 34-tick claim
+  not measured as stated.
+- **Synthesis (120, conditional statements now actual):** meta
+  CONTINUE one seat (op-triple exhaustion certificate owed, 121),
+  c RETIRED AS LEAD (standard k/d/c oracle henceforth), 4/15
+  unassigned, P1 > P6 > P5 (P6 z-necessity now dead via 116),
+  park not triggered, standing order overrides. Batch 13 ranking
+  in experiments/120 FINDINGS — note 116 z recovery postdates it
+  and should re-aim seats 124/128.
