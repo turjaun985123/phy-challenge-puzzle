@@ -163,3 +163,6 @@ all effort on the `k`-from-image route where `x(k·G) mod n ==
 r` verifies without `z` — noting `d` extraction then still
 needs `z` from somewhere. If HIT: record the construction
 here and in ANALYSIS.md; never print or commit a hitting key.
+
+Fix round (CI 48843992305 red): r + N >= P, so recids 2/3 have no
+curve point; recovery now iterates VALID_RECIDS = [0, 1] only.

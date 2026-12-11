@@ -42,6 +42,11 @@ BASE = oracle.SIGNED_TEXT
 HEADER, R, S = oracle.decode_signature()
 RECID = HEADER - 39
 R_INV = oracle.inv(R, oracle.N)
+# r + N >= P for this signature, so recids 2/3 have no curve point
+# (x = r + N is out of field); only recids 0/1 are recoverable.
+VALID_RECIDS = [rc for rc in range(4)
+                if R + (rc // 2) * oracle.N < oracle.P]
+assert VALID_RECIDS == [0, 1], VALID_RECIDS
 TARGET_X = int.from_bytes(oracle.TARGET_PUBKEY[1:], "big")
 TARGET_PARITY = oracle.TARGET_PUBKEY[0] & 1
 ADDRESS = oracle.TARGET_ADDRESS
@@ -174,7 +179,7 @@ def check_z(family, desc, z):
             CROSS_BAD += 1
             print("KAT-FAILURE cross-check family=" + family +
                   " desc=" + desc)
-    for recid in range(4):
+    for recid in VALID_RECIDS:
         RECOVERY_CHECKS += 1
         verdict = hit_check_jac(oracle._jac_add(A_JAC[recid], base_jac))
         if verdict == 2:
@@ -591,7 +596,7 @@ def kats():
     for base in (27, 31, 35, 39):
         for recid in range(4):
             expect((base + recid) - base == recid, "header mapping")
-    for recid in range(4):
+    for recid in VALID_RECIDS:
         neg_a = oracle.mul_jac((oracle.N - S) * R_INV % oracle.N,
                                r_point(R, recid))
         expect(neg_a == A_POINTS[recid ^ 1],
@@ -626,9 +631,13 @@ def main():
     started = time.time()
     build_table()
     for recid in range(4):
-        point = oracle.mul_jac(S * R_INV % oracle.N, r_point(R, recid))
+        if recid in VALID_RECIDS:
+            point = oracle.mul_jac(S * R_INV % oracle.N,
+                                   r_point(R, recid))
+        else:
+            point = None
         A_POINTS.append(point)
-        A_JAC.append((point[0], point[1], 1))
+        A_JAC.append((point[0], point[1], 1) if point else None)
     kats()
     print("base_len=" + str(len(BASE)) +
           " texts20=" + str(len(TEXTS20)) +
@@ -653,7 +662,7 @@ def main():
         total_unique += COUNTS.get(family, 0)
         total_skipped += SKIPPED.get(family, 0)
     assert total_gen == 6020, total_gen
-    assert RECOVERY_CHECKS == total_unique * 4
+    assert RECOVERY_CHECKS == total_unique * len(VALID_RECIDS)
     print("variants_generated=" + str(total_gen) +
           " unique_z=" + str(total_unique) +
           " skipped_seen=" + str(total_skipped) +
