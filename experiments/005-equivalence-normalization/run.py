@@ -335,11 +335,14 @@ def main():
     gender_first = Counter(it["genders"][0] or "-" for it in items)
     print("gender_first: "
           + " ".join(f"{k}:{gender_first[k]}" for k in sorted(gender_first)))
-    print(f"direction_facing_right={sum(it['direction'] for it in items)} "
-          f"multi_person={sum(len(it['parts']) > 1 for it in items)} "
-          f"zwj_glyphs={sum(ZWJ in it['cps'] for it in items)} "
-          f"hair_component={sum(any(c in HAIR for c in it['cps']) "
-                                for it in items)}")
+    n_direction = sum(it["direction"] for it in items)
+    n_multi = sum(len(it["parts"]) > 1 for it in items)
+    n_zwj = sum(ZWJ in it["cps"] for it in items)
+    n_hair = sum(any(c in HAIR for c in it["cps"]) for it in items)
+    print(f"direction_facing_right={n_direction} "
+          f"multi_person={n_multi} "
+          f"zwj_glyphs={n_zwj} "
+          f"hair_component={n_hair}")
 
     # Equivalence-class census per normalization.
     streams = {}
