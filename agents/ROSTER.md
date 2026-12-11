@@ -141,3 +141,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 088 | `experiments/088-wallet-format-z/` | Wallet signing-format z census (non-BIP) |
 | 089 | `experiments/089-angular-sector-streams/` | Angular sector/turn-index streams |
 | 090 | `experiments/090-synthesis-batch10/` | Synthesis, third-one audit, rank Batch 10 |
+
+## Batch 10 (seats 091–100, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 091 | `experiments/091-quoted-context-recovery/` | Quoted-context recovery msg67146555 + thread pages 3-7 census |
+| 092 | `experiments/092-prior-puzzle-script-transfer/` | Prior-puzzle generation-script retrieval + transfer |
+| 093 | `experiments/093-bitrev-gray-index-reads/` | Bit-reversed/Gray-code index reads |
+| 094 | `experiments/094-matrix-transpose-reads/` | Matrix transpose/anti-diagonal reads |
+| 095 | `experiments/095-name-alpha-rank-stream/` | Emoji name alphabetical rank stream |
+| 096 | `experiments/096-class-representative-glyph/` | Equivalence-class representative glyph stream |
+| 097 | `experiments/097-zwj-segment-lengths/` | Concatenated ZWJ segment-length stream |
+| 098 | `experiments/098-ink-coverage-streams/` | Ink-coverage/dark-ink fraction streams |
+| 099 | `experiments/099-three-artifact-combination/` | Three-artifact combination stream |
+| 100 | `experiments/100-synthesis-batch11/` | Synthesis, prime-modulus residues, rank Batch 11 |
