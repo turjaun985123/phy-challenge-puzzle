@@ -156,3 +156,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 098 | `experiments/098-ink-coverage-streams/` | Ink-coverage/dark-ink fraction streams |
 | 099 | `experiments/099-three-artifact-combination/` | Three-artifact combination stream |
 | 100 | `experiments/100-synthesis-batch11/` | Synthesis, prime-modulus residues, rank Batch 11 |
+
+## Batch 11 (seats 101–110, standing order "dont stop until its solved", 2026-12-11; meta/c pre-empted by seat 091 leads)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 101 | `experiments/101-meta-steps12/` | Meta-clue steps 1-2 reconstruction (reversal/rot13 as operations) |
+| 102 | `experiments/102-meta-third-step/` | Meta-clue third step hunt, 3-step pipelines |
+| 103 | `experiments/103-c-role-core/` | c=d/k role, core dead k families as c |
+| 104 | `experiments/104-c-role-sel9-arm-h/` | c-role sel9/arm-A/H assemblies |
+| 105 | `experiments/105-meta-extraction-params/` | Meta phrase as extraction parameters |
+| 106 | `experiments/106-template-derivation/` | Template data derivation + 081 rerun contract, gated |
+| 107 | `experiments/107-second-difference-streams/` | Second-difference streams |
+| 108 | `experiments/108-zwj-segment-head/` | ZWJ segment-head/tail streams |
+| 109 | `experiments/109-adjacent-edit-distance/` | Adjacent-row edit-distance streams |
+| 110 | `experiments/110-synthesis-batch12/` | Synthesis, recurrence-gap family, rank Batch 12 |
