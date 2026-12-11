@@ -66,3 +66,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 038 | `experiments/038-permutation-rank/` | Lehmer windows, class/grey order ranks |
 | 039 | `experiments/039-sorted-set-gaps/` | Distinct base codepoints, presence bitsets |
 | 040 | `experiments/040-adversarial-synthesis/` | Role-assignment audit, rank Batch 05 |
+
+## Batch 05 (seats 041–050, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 041 | `experiments/041-smf-forum-z/` | SMF/forum byte reconstruction for z |
+| 042 | `experiments/042-sel9-arm-a-ground-truth/` | Sel9+arm-A transcription ground truth |
+| 043 | `experiments/043-arm-pair-bitstream/` | Arm-pair relation bitstream as k/d |
+| 044 | `experiments/044-emoji-metadata/` | Emoji metadata channels as k/d |
+| 045 | `experiments/045-point-algebra-k/` | Point-algebra k derivation |
+| 046 | `experiments/046-modal-centre-grey/` | Modal/centre grey stream as k/d |
+| 047 | `experiments/047-error-tolerant-assembly/` | MITM error-tolerant assembly search |
+| 048 | `experiments/048-swapped-phrase-spec/` | Swapped phrases as literal algorithm spec |
+| 049 | `experiments/049-author-corpus-style/` | kTimesG prior-challenge construction priors |
+| 050 | `experiments/050-synthesis-author-pack/` | Synthesis, author-question/park pack, rank Batch 06 |
