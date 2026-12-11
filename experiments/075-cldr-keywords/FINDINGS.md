@@ -108,3 +108,6 @@ unknown rows, or to the keyword-identity channels below.
 - **Alt interleaved/sorted**: repair-table forms beyond windows and
   whole/fold, if rows 9/52/244 are ever adjudicated to the
   tail-dropped sequences.
+
+Fix round (CI 48845989841 red): interleaved generated is 2,426
+(not 2,170 as first asserted); total generated 17,222.

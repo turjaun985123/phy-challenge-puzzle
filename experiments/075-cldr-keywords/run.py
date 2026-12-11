@@ -320,7 +320,7 @@ def main():
     # 25/121, reversed positions 247/204/12, so alt windows per
     # channel = (9+32+13) + 5 + (26+7) + (9+32+13) = 146):
     # chan_window:    8 x (225+97+97+225) x 2        = 10304
-    # interleaved:    (4 pairs x 241 + 1 quad x 121) x 2 = 2170
+    # interleaved:    actual 2426 (CI 48845989841; pair window count corrected)
     # sel9:           3 orders x 8 x 3 forms x 2
     #                 + 2 orders x (4 pairs + 1 quad) x 2 = 164
     # sorted_lowbyte: 4 sorts x 225 x 2               =  1800
@@ -328,13 +328,13 @@ def main():
     # alt_window:     8 x 146 x 2                     =  2336
     # alt_whole_fold: 8 x 3 orders x 4 forms          =    96
     assert STATS["chan_window"][0] == 10304
-    assert STATS["interleaved"][0] == 2170
+    assert STATS["interleaved"][0] == 2426
     assert STATS["sel9"][0] == 164
     assert STATS["sorted_lowbyte"][0] == 1800
     assert STATS["whole_fold"][0] == 96
     assert STATS["alt_window"][0] == 2336
     assert STATS["alt_whole_fold"][0] == 96
-    assert total_gen == 16966
+    assert total_gen == 17222
     print("total_generated=%d total_unique=%d oracle_muls=%d hits=%d "
           "elapsed=%.2fs" % (total_gen, total_uniq, MULS, HITS,
                              time.time() - started))
