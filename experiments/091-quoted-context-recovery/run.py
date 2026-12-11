@@ -288,7 +288,7 @@ def main():
     gen_b = 0
     for text in meta_transforms():
         values = [ord(ch.lower()) - 96 for ch in text]
-        assert len(values) == 16
+        assert len(values) == 17
         assert all(1 <= v <= 26 for v in values)
         for mode in (0, 1, 2):
             if mode == 0:
@@ -298,10 +298,10 @@ def main():
             else:
                 positions = [257 - v for v in values]
             stream = bytes(BY_POS[p][2][0] & 0xFF for p in positions)
-            assert len(stream) == 16
+            assert len(stream) == 17
             for form in (stream, stream[::-1]):
                 gen_b += 1
-                padded = form + bytes(16)
+                padded = form + bytes(15)
                 add("metaclue_three_op_indices",
                     int.from_bytes(padded, "big") % N)
     assert gen_b == EXPECTED_B
