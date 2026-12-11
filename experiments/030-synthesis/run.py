@@ -50,7 +50,7 @@ S_BYTES = list(S_REAL.to_bytes(9, "big"))
 SEL = sorted(S_BYTES)
 HEADLINE_BODY = bytes.fromhex(
     "1dffd7ff0d400f0afcc3fdcefc0d400"
-    "f0da10f3a390f77ff0d400f68fe0d080") + bytes([0x66])
+    "f0da10f3a390f77ff0d400f68fe0d080f")
 SEED = 20261211
 SAMPLES = 30000
 
