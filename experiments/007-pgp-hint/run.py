@@ -482,14 +482,16 @@ def try_candidate(task):
     mdc_ok = False
     inner = rest
     if data_tag == 18:
-        # MDC packet: d3 14 04 + SHA1(prefix + inner + d3 14)
-        if len(rest) >= 22 and rest[-22:-19] == b"\xd3\x14\x04":
+        # MDC packet: d3 14 + SHA1(prefix + inner + d3 14) (22 bytes;
+        # coordinator fix: no 0x04 octet in the packet itself)
+        if len(rest) >= 22 and rest[-22:-20] == b"\xd3\x14":
             inner = rest[:-22]
             expect = hashlib.sha1(prefix + inner + b"\xd3\x14").digest()
             mdc_ok = expect == rest[-20:]
         else:
             return (index, True, False, None,
-                    ["check bytes ok but no MDC packet tail"])
+                    ["check bytes ok but no MDC packet tail",
+                     "rest_hex " + rest.hex()])
     data, notes = extract_literal(inner)
     if data is None:
         notes.append("inner_hex " + inner.hex())
