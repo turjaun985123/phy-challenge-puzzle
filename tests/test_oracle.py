@@ -31,11 +31,18 @@ def test_oracle_rejects_trivial():
         assert not oracle.is_hit(d)
 
 
+def test_jacobian_matches_affine():
+    for k in (1, 2, 3, 12345, 987654321):
+        assert oracle.mul_jac(k) == oracle.mul(k), k
+
+
 def test_signed_text_variant_recovers_target():
-    matches = [name for name, text in oracle.text_variants()
-               if oracle.recover_pubkey(text) == oracle.TARGET_PUBKEY]
-    print("recovering variants:", matches)
-    assert matches, "no documented text variant recovers the funded pubkey"
+    name, text, tried = oracle.find_signed_layout()
+    print(f"layout search tried={tried} found={name}")
+    if text is not None:
+        print("signed text repr:", repr(text))
+        assert oracle.recover_pubkey(text) == oracle.TARGET_PUBKEY
+    assert name is not None, "no layout variant recovers the funded pubkey"
 
 
 if __name__ == "__main__":
@@ -43,5 +50,6 @@ if __name__ == "__main__":
     test_target_pubkey_on_curve()
     test_community_point_on_curve()
     test_oracle_rejects_trivial()
+    test_jacobian_matches_affine()
     test_signed_text_variant_recovers_target()
     print("ALL ORACLE TESTS PASS")
