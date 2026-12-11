@@ -4,8 +4,15 @@
 
 - Signature header 39, `r` full-width, `s` = 23 zero bytes + 9 significant
   bytes `5b890b292ba1abd9b1`. Constructed, not random.
-- The corrected signature over the complete OP text recovers pubkey
-  `02425afd…6650eb` → the funded address. The oracle is exact.
+- Community claim: the corrected signature over the complete OP text
+  recovers pubkey `02425afd…6650eb` → the funded address. **Not yet
+  reproduced here:** 8,192 space/LF layout variants of our transcription
+  were searched in CI (run 48821213895, 2026-12-11) and none recovered the
+  target. Either the exact signed bytes differ from our transcription
+  (CRLF, extra LF, punctuation, title/image markup, separator count) or
+  the digest construction differs. Recovery math itself is CI-proven by
+  synthetic roundtrip. The candidate oracle (d·G vs target pubkey) does
+  not depend on this and is exact.
 - ECDSA: `s = k⁻¹(z + r·d) mod n`. Whoever knows any two of {k, d} plus the
   published (r, s, z) gets the third by direct algebra — milliseconds.
   The 4 ms hint fits algebra, not search.

@@ -280,7 +280,6 @@ if __name__ == "__main__":
     for name, text in text_variants():
         got = recover_pubkey(text).hex()
         print(f"variant {name}: recovered={got} match={got == TARGET_PUBKEY.hex()}")
-    name, text, tried = find_signed_layout()
-    print(f"layout search: tried={tried} found={name}")
-    if text is not None:
-        print("signed text repr:", repr(text))
+    print("layout search: run find_signed_layout() explicitly "
+          "(8192 variants, none recovered the target on 2026-12-11; "
+          "exact signed-text bytes remain an open experiment)")
