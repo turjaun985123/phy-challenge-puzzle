@@ -5,8 +5,14 @@ message + a 2048×2048 spiral of 256 grey emojis around a gold coin.
 Prize **0.008 BTC (800,000 sats)** at
 `bc1qrpn28qa82uyjg37dvsz3w7wpm3kpdea957nm9p`.
 
-**Status: UNSOLVED. Hits: 0.** No private key, WIF, or reproducible final
+**Status: UNSOLVED. Key hits: 0.** No private key, WIF, or reproducible final
 derivation is public (verified against sources 2026-12-11).
+
+Batch 01 (10 seats, CI run 48822720424 green) proved two sub-results:
+the community inside-out point is reproduced byte-for-byte from the
+transcription (seat 003), and the PGP hint decrypts with password
+`already mentioned` to plaintext `2e0a` (`.\n`), MDC-verified (seat 007).
+Exact signed-text bytes and the point's algebraic role remain open.
 
 ## The one hard oracle
 

@@ -21,6 +21,36 @@
   the rest. Which quantity was solved for decides where the hidden data
   lives (image → k? image → d? text tweaks → z?).
 
+## Batch 01 results (CI run 48822720424, green, head 1aaee28)
+
+- **Inside-out point REPRODUCED byte-for-byte (seat 003, proven):** s-bytes
+  as 1-based positions into the 256-emoji in-out A,B transcription, read in
+  ascending draw order (11, 41, 43, 91, 137, 161, 171, 177, 217); each
+  codepoint contributes its low byte; modifiers (skin tones, ZWJ+♀+VS16,
+  facing-right) are load-bearing; 32-byte body + `03` prefix =
+  `031dffd7…0d080f`, on-curve. 449,280 variants searched, 30 exact-match
+  variant names (equivalent formulations). The point's algebraic role is
+  still open; it is not R and not the target (seat 001).
+- **PGP hint DECRYPTED (seat 007, proven):** AES-256 / SHA-512 S2K
+  (65,011,712 octets), password `already mentioned`, plaintext `2e0a`
+  (`.\n`), MDC verified, pure-Python OpenPGP implementation KAT-clean.
+- **Construction order (seats 001+010, algebra):** only feasible order is
+  author fixed k (image-encoded) + chose tiny s + fixed text, solved for
+  d. So d is unstructured, k hides in the image, and candidate k is
+  verifiable z-free via `x(k·G) mod n == r`. Extracting d from a found k
+  still needs exact z.
+- **Transcription census (seats 002+005, CI-printed):** 256/256 rows,
+  arms 128/128 alternating, zero exact duplicates; tone-stripped sequences
+  still all distinct (256); full-equivalence classes 153;
+  base+gender-neutral classes 129. Tone histogram not clean (medium
+  deficit: 23 vs 35–41) — consistent with grayscale reading error.
+- **Negatives:** seat 006 searched 4,864 further text/digest variants
+  (incl. double-LF after "online", CRLF, separator counts, headline,
+  digest constructions) — exact signed bytes still not recovered.
+  Seats 001/004/005/008/009/010 oracle-checked their structured candidate
+  families — all hits=0. Meta-clue `gvonys fhelucrM kbZ` undecided,
+  troll-leaning (seat 008); cracking face = U+1FAEB (Emoji 18.0).
+
 ## Leads (community, unconfirmed)
 
 - 9 significant `s` bytes as indices into the 256-emoji spiral; the nine
