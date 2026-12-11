@@ -146,3 +146,29 @@
   9 arm-A positions until len-32 + on-curve; H = reading-rules checkpoint,
   k assembled elsewhere (mirror/gaps/lengths channels survive grid).
   795 new candidates hits=0.
+
+## Batch 04 results (CI run 48831411641, green, head 9e01c71; first push 48830907204 red seat 032 sel9 list omitted 177, fix green)
+
+- **Key hits: 0.** Still UNSOLVED. Headline scalar attempts ~78k unique
+  (032 relation attempts 417,680 and 033 pair tests 209,605 counted
+  separately).
+- **PNG residual dead as scalar channel (031):** refit unmatched=4 cells
+  (not 16 under this assignment), 4,961 attempts / 1,744 unique, hits=0;
+  structure flag fired only on area-rank (tautological for area<20 set).
+- **Mirror point: no relation (032):** pure pos-1 mirror body len 33,
+  pos+1 len 19 (neither is a point); 2,184 on-curve neighbour-subset
+  bodies, 417,680 relation attempts, notable=0, scalar unique 7,182 hits=0.
+- **Second-channel d/z dead in tested pool (033):** z_unique 2,035 x
+  k_unique 103 = 209,605 pair tests, hits_direct/k/pair all 0.
+- **Walk exhaustive dead (034):** 27,324 generated / 26,964 unique, hits=0.
+- **Canonicalization/repair rerun dead (035):** 22 variants, 3,504
+  generated / 1,169 unique, hits=0.
+- **Toolchain/font gate no_signal (036):** 24 analytic font models best
+  rho=-0.107, perm p=0.9552, zero candidates derived; encoder ranking is
+  hypothesis only (no direct container evidence).
+- **Length/gap (037), permutation-rank (038), sorted-set gaps (039)
+  dead:** 10,145 / 7,465 / 4,211 unique respectively, hits=0.
+- **Role audit (040):** strict "no useless information" FALSIFIED
+  conditional on dead list (4/15 elements unassigned: headline market
+  sentence, date, coin, cracking face); 1,058 new candidates hits=0.
+  Batch 05 ranking in experiments/040 FINDINGS.

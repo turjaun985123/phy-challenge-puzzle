@@ -14,6 +14,7 @@ transcription (seat 003), and the PGP hint decrypts with password
 `already mentioned` to plaintext `2e0a` (`.\n`), MDC-verified (seat 007).
 Batch 02 (CI 48826032648 green) added: signed bytes still unrecovered after >36k variants, all contiguous k-stream windows dead, meta-clue closed as bait, spiral geometry pixel-confirmed (in-out order), tone-vs-grey correlation chance-level. Key hits still 0.
 Batch 03 (CI 48829006570 green) added: sel9-transform/error, arm-A, strided, s-permutation, word-level-z (>54k signed variants), filler-checksum and tone-histogram families all dead; glyph shape re-ID pipeline invalid; arm-A rejection-sampling fingerprint strengthened (1/852 unrestricted successes all-odd). Key hits still 0. Standing order: batches continue until solved.
+Batch 04 (CI 48831411641 green) added: PNG residual, mirror-point, second-channel d/z, exhaustive walks, canonicalization rerun, toolchain/font gate, length/gap, permutation-rank and sorted-set families all dead; strict 'no useless information' falsified conditional on dead list. Key hits still 0.
 
 ## The one hard oracle
 
