@@ -111,3 +111,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 068 | `experiments/068-equivalence-graph/` | Equivalence-graph edge/degree streams |
 | 069 | `experiments/069-png-filter-idat/` | PNG scanline-filter/IDAT byte streams |
 | 070 | `experiments/070-synthesis-batch08/` | Synthesis, P5/P6 re-rank, rank Batch 08 |
+
+## Batch 08 (seats 071–080, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 071 | `experiments/071-codepoint-deltas/` | Consecutive codepoint delta streams as k/d |
+| 072 | `experiments/072-z-bip322/` | z via BIP322/signing-standard variants |
+| 073 | `experiments/073-nonrgi-repair/` | Rows 9/52/244 non-RGI repair assemblies (rescoped; no ancillary PNG chunks) |
+| 074 | `experiments/074-coord-16bit/` | 16-bit formula coordinate quantization streams |
+| 075 | `experiments/075-cldr-keywords/` | Exact CLDR keyword/annotation streams |
+| 076 | `experiments/076-modifier-position/` | Modifier position/component streams |
+| 077 | `experiments/077-author-post-census/` | Complete author-post census, missed-clue audit |
+| 078 | `experiments/078-mean-grey-stream/` | Per-cell mean-grey byte stream |
+| 079 | `experiments/079-h-selector-depth3/` | H-selector depth 3 and arm-restricted forms |
+| 080 | `experiments/080-synthesis-batch09/` | Synthesis, prefix-integral family, rank Batch 09 |

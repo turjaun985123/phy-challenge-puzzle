@@ -22,7 +22,7 @@ Record cross-checked: https://puzzles.agntn.dev/collections/phy
 | 2026-09-05 | meta-clue: `gvonys fhelucrM kbZ` — "to either wake up or confuse even more your LLMs" |
 | 2026-09-06 | "There's no 'useless' information added into the puzzle"; LLMs can't deduce what is in plain sight |
 | 2026-09-07 | skin tones needed to reconstruct the redrawn image correctly |
-| 2026-09-15 | "all the clues I've given were already in the puzzle… The smart approach can find the correct solution in 4 milliseconds" |
+| 2026-09-15 | "The third one helps as well." (msg67146555, referent not in obtainable record, seat 077) + "all the clues I've given were already in the puzzle… The smart approach can find the correct solution in 4 milliseconds" |
 | 2026-09-23 | a post that is only: "This is a hint." |
 | 2026-10-07 | "So what does everyone think about the cracking face emoji?" |
 | 2026-11-18 | "There's nothing weird you need to assume… everything is very logical and self-contained. Though one needs to 🤔 out of the 📦" (think outside the box); no longer worried the difficulty was extreme |

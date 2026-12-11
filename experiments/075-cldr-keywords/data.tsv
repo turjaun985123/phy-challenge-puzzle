@@ -1,0 +1,285 @@
+# Seat 075 derived table: exact CLDR (en) emoji annotations per transcribed row.
+# Source: unicode-org/cldr-json, CLDR 49.0.0 (main commit
+#   7d2b9cb11cec08f4d333ad73209deb3df0711c3b, "49.0.0 release"), files:
+#   cldr-json/cldr-annotations-full/annotations/en/annotations.json
+#     sha256 6b6b6e0e5f211bc31cf3fa39f385d80dea6cd19ee19bbc6db9071fce3ae5d360
+#   cldr-json/cldr-annotations-derived-full/annotationsDerived/en/annotations.json
+#     sha256 7aad034f689cb6553f8d7366bfee8c4ea2818c7776907bc5118aab575223dea3
+# Cross-check: tags 48.0.0 and 47.0.0 give byte-identical tts+keyword
+#   entries for every matched row below (checked 2026-12-12); the table is
+#   therefore stable across CLDR 47-49 for this corpus. CLDR 46 differs
+#   on 14 matched rows, CLDR 45 on most; pre-47 tables are NOT covered.
+# Match rule: exact codepoint sequence as CLDR key, else sequence with
+#   U+FE0F stripped (CLDR keys omit FE0F for 87 of these rows; no row has
+#   both forms). Validation: tts equals the seat-002 transcription name
+#   (case-insensitive) for 253/253 matched rows.
+# Coverage: 253/256 known (77 annotations + 176 annotationsDerived).
+#   Rows 9, 52, 244 as transcribed (trailing 200D 1F430) have NO CLDR
+#   entry in 47/48/49: known=0, all primary channels 0, never faked.
+#   alt_* columns hold the nearest-RGI repair for those three rows only
+#   (trailing 200D 1F430 dropped; that entry exists in annotationsDerived
+#   and its tts equals the transcription name). For known rows alt_*
+#   repeats the primary channels. Alt is a repair hypothesis, not exact.
+# Lengths are character (codepoint) counts, not UTF-8 bytes; only rows
+#   81 and 121 contain a non-ASCII keyword character (curly apostrophe).
+# columns: index known source match kw_count first_kw_len first_kw_initial
+#   last_kw_len last_kw_initial tts_len total_kw_chars joined_kw_len
+#   alt_kw_count alt_first_kw_len alt_first_kw_initial alt_last_kw_len
+#   alt_last_kw_initial alt_tts_len alt_total_kw_chars alt_joined_kw_len
+#   tts keywords(|-joined) alt_tts alt_keywords(|-joined, unknown rows only)
+1	1	annotations	exact	7	4	98	6	115	4	33	39	7	4	98	6	115	4	33	39	nose	body|nose|noses|nosey|odor|smell|smells		
+2	1	annotationsDerived	noFE0F	6	5	106	6	115	33	46	51	6	5	106	6	115	33	46	51	man judge: medium-light skin tone	judge|justice|law|man|medium-light skin tone|scales		
+3	1	annotationsDerived	noFE0F	8	9	102	5	119	42	60	67	8	9	102	5	119	42	60	67	woman gesturing NO: medium-light skin tone	forbidden|gesture|hand|medium-light skin tone|NO|not|prohibit|woman		
+4	1	annotationsDerived	exact	4	4	102	15	108	28	39	42	4	4	102	15	108	28	39	42	firefighter: light skin tone	fire|firefighter|firetruck|light skin tone		
+5	1	annotationsDerived	noFE0F	8	8	101	3	111	33	51	58	8	8	101	3	111	33	51	58	man gesturing OK: light skin tone	exercise|gesture|gesturing|hand|light skin tone|man|OK|omg		
+6	1	annotationsDerived	exact	7	13	97	5	119	36	52	58	7	13	97	5	119	36	52	58	man with white cane: light skin tone	accessibility|blind|cane|light skin tone|man|probing|white		
+7	1	annotationsDerived	noFE0F	8	8	101	5	119	41	59	66	8	8	101	5	119	41	59	66	woman gesturing OK: medium-dark skin tone	exercise|gesture|gesturing|hand|medium-dark skin tone|OK|omg|woman		
+8	1	annotationsDerived	exact	11	7	103	7	114	42	72	82	11	7	103	7	114	42	72	82	person raising hand: medium-dark skin tone	gesture|hand|here|know|me|medium-dark skin tone|person|pick|question|raise|raising		
+9	0	unknown	none	0	0	0	0	0	0	0	0	17	6	98	8	116	62	128	144			people with bunny ears: medium-light skin tone, dark skin tone	bestie|bff|bunny|counterpart|dancer|dark skin tone|double|ear|identical|medium-light skin tone|pair|party|partying|people|soulmate|twin|twinsies
+10	1	annotationsDerived	noFE0F	12	7	98	7	119	39	104	115	12	7	98	7	119	39	104	115	woman lifting weights: medium skin tone	barbell|bodybuilder|deadlift|lifter|lifting|medium skin tone|powerlifting|weight|weightlifter|weights|woman|workout		
+11	1	annotationsDerived	exact	8	14	100	2	117	33	48	55	8	14	100	2	117	33	48	55	index pointing up: dark skin tone	dark skin tone|finger|hand|index|point|pointing|this|up		
+12	1	annotationsDerived	exact	11	7	98	5	115	39	78	88	11	7	98	5	115	39	78	88	person mountain biking: light skin tone	bicycle|bicyclist|bike|biking|cycle|cyclist|light skin tone|mountain|person|riding|sport		
+13	1	annotationsDerived	exact	5	5	97	21	109	32	36	40	5	5	97	21	109	32	36	40	man: medium-dark skin tone, bald	adult|bald|bro|man|medium-dark skin tone		
+14	1	annotationsDerived	noFE0F	14	5	97	5	119	43	83	96	14	5	97	5	119	43	83	96	woman walking: dark skin tone, facing right	amble|dark skin tone|facing|gait|hike|man|pace|pedestrian|right|stride|stroll|walk|walking|woman		
+15	1	annotations	exact	9	5	97	5	119	9	52	60	9	5	97	5	119	9	52	60	old woman	adult|elderly|grandma|grandmother|granny|lady|old|wise|woman		
+16	1	annotationsDerived	exact	10	5	99	4	116	25	70	79	10	5	99	4	116	25	70	79	princess: light skin tone	crown|fairy|fairytale|fantasy|light skin tone|princess|queen|royal|royalty|tale		
+17	1	annotationsDerived	noFE0F	6	5	106	5	119	35	48	53	6	5	106	5	119	35	48	53	woman judge: medium-light skin tone	judge|justice|law|medium-light skin tone|scales|woman		
+18	1	annotationsDerived	exact	8	8	98	8	112	45	55	62	8	8	98	8	112	45	55	62	backhand index pointing left: light skin tone	backhand|finger|hand|index|left|light skin tone|point|pointing		
+19	1	annotationsDerived	exact	17	3	98	3	121	34	84	100	17	3	98	3	121	34	84	100	waving hand: medium-dark skin tone	bye|cya|g2g|greetings|gtg|hand|hello|hey|hi|later|medium-dark skin tone|outtie|ttfn|ttyl|wave|yo|you		
+20	1	annotationsDerived	noFE0F	14	6	98	5	119	45	96	109	14	6	98	5	119	45	96	109	woman getting haircut: medium-light skin tone	barber|beauty|chop|cosmetology|cut|groom|hair|haircut|medium-light skin tone|parlor|person|shears|style|woman		
+21	1	annotationsDerived	exact	6	5	97	5	115	27	43	48	6	5	97	5	115	27	43	48	foot: medium-dark skin tone	ankle|feet|foot|kick|medium-dark skin tone|stomp		
+22	1	annotationsDerived	exact	4	5	97	8	114	32	33	36	4	5	97	8	114	32	33	36	person: dark skin tone, red hair	adult|dark skin tone|person|red hair		
+23	1	annotationsDerived	noFE0F	8	6	100	6	119	40	66	73	8	6	100	6	119	40	66	73	man health worker: medium-dark skin tone	doctor|health|healthcare|man|medium-dark skin tone|nurse|therapist|worker		
+24	1	annotations	exact	9	5	98	7	118	7	61	69	9	5	98	7	118	7	61	69	vampire	blood|Dracula|fangs|halloween|scary|supernatural|teeth|undead|vampire		
+25	1	annotations	noFE0F	10	12	100	5	119	11	64	73	10	12	100	5	119	11	64	73	man pouting	disappointed|downtrodden|frown|grimace|man|pouting|scowl|sulk|upset|whine		
+26	1	annotationsDerived	exact	11	12	100	5	119	37	88	98	11	12	100	5	119	37	88	98	person pouting: medium-dark skin tone	disappointed|downtrodden|frown|grimace|medium-dark skin tone|person|pouting|scowl|sulk|upset|whine		
+27	1	annotations	exact	5	11	101	5	119	14	43	47	5	11	101	5	119	14	43	47	woman mechanic	electrician|mechanic|plumber|tradesperson|woman		
+28	1	annotations	exact	9	5	99	3	122	3	50	58	9	5	99	3	122	3	50	58	ZZZ	comic|good|goodnight|night|sleep|sleeping|sleepy|tired|zzz		
+29	1	annotations	exact	3	6	102	6	109	13	16	18	3	6	102	6	109	13	16	18	middle finger	finger|hand|middle		
+30	1	annotationsDerived	noFE0F	11	8	97	5	119	36	83	93	11	8	97	5	119	36	83	93	woman bouncing ball: light skin tone	athletic|ball|basketball|bouncing|championship|dribble|light skin tone|net|player|throw|woman		
+31	1	annotationsDerived	noFE0F	13	5	97	7	119	43	80	92	13	5	97	7	119	43	80	92	man walking: medium skin tone, facing right	amble|facing|gait|hike|man|medium skin tone|pace|pedestrian|right|stride|stroll|walk|walking		
+32	1	annotationsDerived	noFE0F	13	5	97	5	119	41	87	99	13	5	97	5	119	41	87	99	woman facepalming: medium-light skin tone	again|bewilder|disbelief|exasperation|facepalm|medium-light skin tone|no|not|oh|omg|shock|smh|woman		
+33	1	annotations	noFE0F	11	7	97	5	117	12	86	96	11	7	97	5	117	12	86	96	man frowning	annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|man|upset		
+34	1	annotationsDerived	exact	8	2	43	3	121	33	46	53	8	2	43	3	121	33	46	53	thumbs up: medium-light skin tone	+1|good|hand|like|medium-light skin tone|thumb|up|yes		
+35	1	annotationsDerived	noFE0F	7	13	97	21	109	31	55	61	7	13	97	21	109	31	55	61	deaf man: medium-dark skin tone	accessibility|deaf|ear|gesture|hear|man|medium-dark skin tone		
+36	1	annotationsDerived	exact	5	14	100	7	116	23	48	52	5	14	100	7	116	23	48	52	teacher: dark skin tone	dark skin tone|instructor|lecturer|professor|teacher		
+37	1	annotationsDerived	exact	7	5	99	12	116	35	71	77	7	5	99	12	116	35	71	77	technologist: medium-dark skin tone	coder|computer|developer|inventor|medium-dark skin tone|software|technologist		
+38	1	annotations	exact	5	1	63	3	114	17	27	31	5	1	63	3	114	17	27	31	red question mark	?|mark|punctuation|question|red		
+39	1	annotationsDerived	exact	8	9	97	6	119	35	67	74	8	9	97	6	119	35	67	74	woman office worker: dark skin tone	architect|business|dark skin tone|manager|office|white-collar|woman|worker		
+40	1	annotationsDerived	noFE0F	7	6	100	6	119	37	64	70	7	6	100	6	119	37	64	70	health worker: medium-light skin tone	doctor|health|healthcare|medium-light skin tone|nurse|therapist|worker		
+41	1	annotationsDerived	noFE0F	9	5	99	5	119	30	58	66	9	5	99	5	119	30	58	66	woman climbing: dark skin tone	climb|climber|climbing|dark skin tone|mountain|rock|scale|up|woman		
+42	1	annotations	exact	4	4	102	5	119	17	29	32	4	4	102	5	119	17	29	32	woman firefighter	fire|firefighter|firetruck|woman		
+43	1	annotationsDerived	exact	7	8	99	10	115	35	59	65	7	8	99	10	115	35	59	65	raised fist: medium-light skin tone	clenched|fist|hand|medium-light skin tone|punch|raised|solidarity		
+44	1	annotationsDerived	exact	5	13	97	10	119	43	49	53	5	13	97	10	119	43	49	53	person in manual wheelchair: dark skin tone	accessibility|dark skin tone|manual|person|wheelchair		
+45	1	annotationsDerived	noFE0F	10	3	101	4	109	25	69	78	10	3	101	4	109	25	69	78	man elf: medium skin tone	elf|elves|enchantment|fantasy|folklore|magic|magical|man|medium skin tone|myth		
+46	1	annotations	noFE0F	13	6	98	5	115	19	72	84	13	6	98	5	115	19	72	84	man getting haircut	barber|beauty|chop|cosmetology|cut|groom|hair|haircut|man|parlor|person|shears|style		
+47	1	annotationsDerived	exact	9	2	97	3	121	46	54	62	9	2	97	3	121	46	54	62	index pointing at the viewer: medium skin tone	at|finger|hand|index|medium skin tone|pointing|poke|viewer|you		
+48	1	annotations	exact	6	3	107	6	117	3	30	35	6	3	107	6	117	3	30	35	key	key|keys|lock|major|password|unlock		
+49	1	annotationsDerived	exact	14	5	100	3	119	34	96	109	14	5	100	3	119	34	96	109	person shrugging: medium skin tone	doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|medium skin tone|person|shrug|shrugging|whatever|who		
+50	1	annotations	exact	9	4	102	5	119	12	51	59	9	4	102	5	119	12	51	59	winking face	face|flirt|heartbreaker|sexy|slide|tease|wink|winking|winks		
+51	1	annotationsDerived	noFE0F	5	14	100	5	119	31	37	41	5	14	100	5	119	31	37	41	woman detective: dark skin tone	dark skin tone|detective|sleuth|spy|woman		
+52	0	unknown	none	0	0	0	0	0	0	0	0	18	6	98	8	116	58	130	147			men with bunny ears: dark skin tone, medium-dark skin tone	bestie|bff|bunny|counterpart|dancer|dark skin tone|double|ear|identical|medium-dark skin tone|men|pair|party|partying|people|soulmate|twin|twinsies
+53	1	annotationsDerived	exact	12	11	99	4	120	28	83	94	12	11	99	4	120	28	83	94	Santa Claus: light skin tone	celebration|Christmas|claus|fairy|fantasy|father|holiday|light skin tone|merry|santa|tale|xmas		
+54	1	annotations	exact	5	6	102	4	115	17	26	30	5	6	102	4	115	17	26	30	sign of the horns	finger|hand|horns|rock-on|sign		
+55	1	annotationsDerived	noFE0F	5	5	98	5	119	32	36	40	5	5	98	5	119	32	36	40	woman with veil: light skin tone	bride|light skin tone|veil|wedding|woman		
+56	1	annotationsDerived	noFE0F	8	9	102	8	112	39	57	64	8	9	102	8	112	39	57	64	man gesturing NO: medium-dark skin tone	forbidden|gesture|hand|man|medium-dark skin tone|NO|not|prohibit		
+57	1	annotationsDerived	exact	13	5	97	3	115	41	87	99	13	5	97	3	115	41	87	99	person facepalming: medium-dark skin tone	again|bewilder|disbelief|exasperation|facepalm|medium-dark skin tone|no|not|oh|omg|person|shock|smh		
+58	1	annotationsDerived	noFE0F	14	5	97	7	119	46	86	99	14	5	97	7	119	46	86	99	person walking: medium skin tone, facing right	amble|facing|gait|hike|man|medium skin tone|pace|pedestrian|person|right|stride|stroll|walk|walking		
+59	1	annotationsDerived	noFE0F	6	5	98	5	119	41	54	59	6	5	98	5	119	41	54	59	woman: medium-light skin tone, blond hair	blond|blond-haired|blonde|hair|medium-light skin tone|woman		
+60	1	annotations	noFE0F	11	3	100	6	117	18	58	68	11	3	100	6	117	18	58	68	man in steamy room	day|luxurious|man|pamper|relax|room|sauna|spa|steam|steambath|unwind		
+61	1	annotationsDerived	noFE0F	9	13	97	5	119	52	65	73	9	13	97	5	119	52	65	73	woman with white cane: light skin tone, facing right	accessibility|blind|cane|facing|light skin tone|probing|right|white|woman		
+62	1	annotationsDerived	exact	10	5	99	4	116	24	68	77	10	5	99	4	116	24	68	77	prince: medium skin tone	crown|fairy|fairytale|fantasy|king|medium skin tone|prince|royal|royalty|tale		
+63	1	annotationsDerived	exact	12	7	98	7	119	45	110	121	12	7	98	7	119	45	110	121	person lifting weights: medium-dark skin tone	barbell|bodybuilder|deadlift|lifter|lifting|medium-dark skin tone|person|powerlifting|weight|weightlifter|weights|workout		
+64	1	annotationsDerived	exact	14	7	102	3	122	38	98	111	14	7	102	3	122	38	98	111	pinched fingers: medium-dark skin tone	fingers|gesture|hand|hold|huh|interrogation|medium-dark skin tone|patience|pinched|relax|sarcastic|ugh|what|zip		
+65	1	annotations	exact	4	9	97	5	115	13	23	26	4	9	97	5	115	13	23	26	man astronaut	astronaut|man|rocket|space		
+66	1	annotations	exact	16	3	49	7	115	30	76	91	16	3	49	7	115	30	76	91	kissing face with smiling eyes	143|closed|date|dating|eye|eyes|face|flirt|ily|kiss|kisses|kissing|love|night|smile|smiling		
+67	1	annotationsDerived	exact	4	4	99	5	119	33	34	37	4	4	99	5	119	33	34	37	woman cook: medium-dark skin tone	chef|cook|medium-dark skin tone|woman		
+68	1	annotationsDerived	exact	6	10	105	7	116	35	59	64	6	10	105	7	116	35	59	64	man teacher: medium-light skin tone	instructor|lecturer|man|medium-light skin tone|professor|teacher		
+69	1	annotationsDerived	exact	5	14	100	7	118	28	31	35	5	14	100	7	118	28	31	35	victory hand: dark skin tone	dark skin tone|hand|peace|v|victory		
+70	1	annotationsDerived	exact	8	9	98	5	119	39	82	89	8	9	98	5	119	39	82	89	woman scientist: medium-light skin tone	biologist|chemist|engineer|mathematician|medium-light skin tone|physicist|scientist|woman		
+71	1	annotationsDerived	exact	6	6	102	6	86	36	48	53	6	6	102	6	86	36	48	53	vulcan salute: medium-dark skin tone	finger|hand|hands|medium-dark skin tone|salute|Vulcan		
+72	1	annotationsDerived	exact	4	6	97	7	112	34	38	41	4	6	97	7	112	34	38	41	man artist: medium-light skin tone	artist|man|medium-light skin tone|palette		
+73	1	annotations	exact	12	6	98	5	115	22	69	80	12	6	98	5	115	22	69	80	person getting haircut	barber|beauty|chop|cosmetology|cut|groom|hair|haircut|parlor|person|shears|style		
+74	1	annotationsDerived	exact	17	7	97	5	116	30	91	107	17	7	97	5	116	30	91	107	OK hand: medium-dark skin tone	awesome|bet|dope|fleek|fosho|got|gotcha|hand|legit|medium-dark skin tone|OK|okay|pinch|rad|sure|sweet|three		
+75	1	annotationsDerived	exact	14	4	98	6	114	35	81	94	14	4	98	6	114	35	81	94	person rowing boat: light skin tone	boat|canoe|cruise|fishing|lake|light skin tone|oar|paddle|person|raft|river|row|rowboat|rowing		
+76	1	annotationsDerived	exact	5	4	103	10	115	33	49	53	5	4	103	10	115	33	49	53	superhero: medium-light skin tone	good|hero|medium-light skin tone|superhero|superpower		
+77	1	annotationsDerived	noFE0F	10	8	99	7	116	30	81	90	10	8	99	7	116	30	81	90	mermaid: medium-dark skin tone	creature|fairytale|folklore|medium-dark skin tone|mermaid|merwoman|ocean|sea|siren|trident		
+78	1	annotationsDerived	exact	11	8	97	5	116	44	91	101	11	8	97	5	116	44	91	101	person bouncing ball: medium-light skin tone	athletic|ball|basketball|bouncing|championship|dribble|medium-light skin tone|net|person|player|throw		
+79	1	annotationsDerived	exact	7	5	98	8	112	29	49	55	7	5	98	8	112	29	49	55	pregnant man: light skin tone	belly|bloated|full|light skin tone|man|overeat|pregnant		
+80	1	annotationsDerived	exact	5	6	102	7	114	33	45	49	5	6	102	7	114	33	45	49	man farmer: medium-dark skin tone	farmer|gardener|man|medium-dark skin tone|rancher		
+81	1	annotations	exact	11	4	102	3	121	13	52	62	11	4	102	3	121	13	52	62	saluting face	face|good|luck|ma’am|OK|respect|salute|saluting|sir|troops|yes		
+82	1	annotationsDerived	exact	12	3	100	6	117	38	76	87	12	3	100	6	117	38	76	87	person in steamy room: light skin tone	day|light skin tone|luxurious|pamper|person|relax|room|sauna|spa|steam|steambath|unwind		
+83	1	annotationsDerived	exact	3	22	109	5	119	38	35	37	3	22	109	5	119	38	35	37	pregnant woman: medium-light skin tone	medium-light skin tone|pregnant|woman		
+84	1	annotations	exact	9	7	100	2	117	14	40	48	9	7	100	2	117	14	40	48	palm down hand	dismiss|down|drop|dropped|hand|palm|pick|shoo|up		
+85	1	annotationsDerived	noFE0F	14	4	98	5	119	41	87	100	14	4	98	5	119	41	87	100	woman rowing boat: medium-light skin tone	boat|canoe|cruise|fishing|lake|medium-light skin tone|oar|paddle|raft|river|row|rowboat|rowing|woman		
+86	1	annotationsDerived	exact	3	8	103	7	115	30	36	38	3	8	103	7	115	30	36	38	student: medium-dark skin tone	graduate|medium-dark skin tone|student		
+87	1	annotationsDerived	exact	5	5	97	10	119	32	36	40	5	5	97	10	119	32	36	40	man: light skin tone, white hair	adult|bro|light skin tone|man|white hair		
+88	1	annotations	noFE0F	9	5	100	5	119	11	43	51	9	5	100	5	119	11	43	51	woman genie	djinn|fantasy|genie|jinn|lamp|myth|rub|wishes|woman		
+89	1	annotationsDerived	exact	11	9	97	10	117	32	78	88	11	9	97	10	117	32	78	88	police officer: medium skin tone	apprehend|arrest|citation|cop|law|medium skin tone|officer|over|police|pulled|undercover		
+90	1	annotations	noFE0F	2	7	99	7	119	7	14	15	2	7	99	7	119	7	14	15	warning	caution|warning		
+91	1	annotationsDerived	exact	12	4	102	5	115	32	70	81	12	4	102	5	115	32	70	81	person running: medium skin tone	fast|hurry|marathon|medium skin tone|move|person|quick|race|racing|run|rush|speed		
+92	1	annotations	exact	9	6	99	5	116	11	46	54	9	6	99	5	116	11	46	54	sleepy face	crying|face|good|night|sad|sleep|sleeping|sleepy|tired		
+93	1	annotationsDerived	noFE0F	7	13	97	5	119	58	61	67	7	13	97	5	119	58	61	67	woman in manual wheelchair: medium skin tone, facing right	accessibility|facing|manual|medium skin tone|right|wheelchair|woman		
+94	1	annotationsDerived	noFE0F	5	5	98	3	109	31	38	42	5	5	98	3	109	31	38	42	man: dark skin tone, blond hair	blond|blond-haired|dark skin tone|hair|man		
+95	1	annotations	noFE0F	7	9	104	4	119	13	56	62	7	9	104	4	119	13	56	62	mending heart	healthier|heart|improving|mending|recovering|recuperating|well		
+96	1	annotations	exact	5	4	99	6	112	12	33	37	5	4	99	6	112	12	33	37	puzzle piece	clue|interlocking|jigsaw|piece|puzzle		
+97	1	annotationsDerived	exact	4	8	103	5	119	37	42	45	4	8	103	5	119	37	42	45	woman student: medium-light skin tone	graduate|medium-light skin tone|student|woman		
+98	1	annotationsDerived	exact	9	4	98	5	119	38	74	82	9	4	98	5	119	38	74	82	breast-feeding: medium-light skin tone	baby|breast|breast-feeding|feeding|medium-light skin tone|mom|mother|nursing|woman		
+99	1	annotationsDerived	exact	13	4	98	3	116	38	81	93	13	4	98	3	116	38	81	93	person golfing: medium-light skin tone	ball|birdie|caddy|driving|golf|golfing|green|medium-light skin tone|person|pga|putt|range|tee		
+100	1	annotationsDerived	noFE0F	12	5	98	6	119	39	77	88	12	5	98	6	119	39	77	88	man construction worker: dark skin tone	build|construction|dark skin tone|fix|hardhat|hat|man|rebuild|remodel|repair|work|worker		
+101	1	annotations	exact	8	5	100	6	119	5	38	45	8	5	100	6	119	5	38	45	genie	djinn|fantasy|genie|jinn|lamp|myth|rub|wishes		
+102	1	annotationsDerived	exact	4	6	99	6	115	30	39	42	4	6	99	6	115	30	39	42	selfie: medium-light skin tone	camera|medium-light skin tone|phone|selfie		
+103	1	annotationsDerived	exact	4	22	109	8	115	39	41	44	4	22	109	8	115	39	41	44	person standing: medium-light skin tone	medium-light skin tone|person|stand|standing		
+104	1	annotationsDerived	exact	15	7	97	5	115	31	96	110	15	7	97	5	115	31	96	110	person bowing: medium skin tone	apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|medium skin tone|person|pity|regret|sorry		
+105	1	annotationsDerived	exact	7	11	98	7	121	21	55	61	7	11	98	7	121	21	55	61	child: dark skin tone	bright-eyed|child|dark skin tone|grandchild|kid|young|younger		
+106	1	annotationsDerived	noFE0F	8	6	100	6	119	36	62	69	8	6	100	6	119	36	62	69	woman health worker: light skin tone	doctor|health|healthcare|light skin tone|nurse|therapist|woman|worker		
+107	1	annotationsDerived	noFE0F	4	3	109	7	119	36	35	38	4	3	109	7	119	36	35	38	man with veil: medium-dark skin tone	man|medium-dark skin tone|veil|wedding		
+108	1	annotations	exact	3	6	112	7	119	21	19	21	3	6	112	7	119	21	19	21	person wearing turban	person|turban|wearing		
+109	1	annotations	noFE0F	13	4	98	6	114	15	63	75	13	4	98	6	114	15	63	75	man rowing boat	boat|canoe|cruise|fishing|lake|man|oar|paddle|raft|river|row|rowboat|rowing		
+110	1	annotationsDerived	noFE0F	10	7	98	5	119	29	69	78	10	7	98	5	119	29	69	78	woman biking: light skin tone	bicycle|bicyclist|bike|biking|cycle|cyclist|light skin tone|riding|sport|woman		
+111	1	annotationsDerived	noFE0F	7	13	97	5	119	66	69	75	7	13	97	5	119	66	69	75	woman in motorized wheelchair: medium-dark skin tone, facing right	accessibility|facing|medium-dark skin tone|motorized|right|wheelchair|woman		
+112	1	annotations	noFE0F	13	4	102	5	119	21	81	93	13	4	102	5	119	21	81	93	woman getting massage	face|getting|headache|massage|relax|relaxing|salon|soothe|spa|tension|therapy|treatment|woman		
+113	1	annotationsDerived	noFE0F	15	7	97	5	119	30	95	109	15	7	97	5	119	30	95	109	woman bowing: medium skin tone	apology|ask|beg|bow|bowing|favor|forgive|gesture|meditate|meditation|medium skin tone|pity|regret|sorry|woman		
+114	1	annotationsDerived	exact	10	4	98	7	110	40	68	77	10	4	98	7	110	40	68	77	man feeding baby: medium-light skin tone	baby|dad|father|feed|feeding|man|medium-light skin tone|nanny|newborn|nursing		
+115	1	annotations	exact	8	10	97	3	119	15	40	47	8	10	97	3	119	15	40	47	astonished face	astonished|cost|face|no|omg|shocked|totally|way		
+116	1	annotationsDerived	exact	7	5	99	4	108	31	47	53	7	5	99	4	108	31	47	53	crossed fingers: dark skin tone	cross|crossed|dark skin tone|finger|fingers|hand|luck		
+117	1	annotationsDerived	noFE0F	8	9	102	9	116	32	61	68	8	9	102	9	116	32	61	68	woman swimming: medium skin tone	freestyle|man|medium skin tone|sport|swim|swimmer|swimming|triathlon		
+118	1	annotationsDerived	exact	9	3	101	4	109	26	71	79	9	3	101	4	109	26	71	79	elf: medium-dark skin tone	elf|elves|enchantment|fantasy|folklore|magic|magical|medium-dark skin tone|myth		
+119	1	annotationsDerived	exact	4	4	102	10	114	34	41	44	4	4	102	10	114	34	41	44	right-facing fist: light skin tone	fist|light skin tone|right-facing|rightwards		
+120	1	annotationsDerived	exact	8	9	98	9	115	36	79	86	8	9	98	9	115	36	79	86	man scientist: medium-dark skin tone	biologist|chemist|engineer|man|mathematician|medium-dark skin tone|physicist|scientist		
+121	1	annotationsDerived	exact	13	5	100	5	119	29	85	97	13	5	100	5	119	29	85	97	woman dancing: dark skin tone	dance|dancer|dancing|dark skin tone|elegant|festive|flair|flamenco|groove|let’s|salsa|tango|woman		
+122	1	annotations	exact	11	4	98	8	118	13	47	57	11	4	98	8	118	13	47	57	face vomiting	barf|ew|face|gross|puke|sick|spew|throw|up|vomit|vomiting		
+123	1	annotations	exact	14	5	97	4	116	21	78	91	14	5	97	4	116	21	78	91	angry face with horns	angry|demon|devil|evil|face|fairy|fairytale|fantasy|horns|imp|mischievous|purple|shade|tale		
+124	1	annotations	exact	8	4	101	4	119	11	41	48	8	4	101	4	119	11	41	48	hushed face	epic|face|hushed|omg|stunned|surprised|whoa|woah		
+125	1	annotationsDerived	exact	9	11	99	7	114	29	66	74	9	11	99	7	114	29	66	74	raising hands: dark skin tone	celebration|dark skin tone|gesture|hand|hands|hooray|praise|raised|raising		
+126	1	annotationsDerived	noFE0F	7	13	97	10	119	58	61	67	7	13	97	10	119	58	61	67	person in manual wheelchair: light skin tone, facing right	accessibility|facing|light skin tone|manual|person|right|wheelchair		
+127	1	annotationsDerived	exact	5	5	98	8	119	29	40	44	5	5	98	8	119	29	40	44	person: dark skin tone, beard	beard|bearded|dark skin tone|person|whiskers		
+128	1	annotationsDerived	exact	10	6	99	4	119	34	58	67	10	6	99	4	119	34	58	67	palms up together: light skin tone	cupped|dua|hands|light skin tone|palms|pray|prayer|together|up|wish		
+129	1	annotations	noFE0F	11	7	98	7	119	19	86	96	11	7	98	7	119	19	86	96	man lifting weights	barbell|bodybuilder|deadlift|lifter|lifting|man|powerlifting|weight|weightlifter|weights|workout		
+130	1	annotationsDerived	noFE0F	8	3	98	5	119	41	70	77	8	3	98	5	119	41	70	77	woman supervillain: medium-dark skin tone	bad|criminal|evil|medium-dark skin tone|superpower|supervillain|villain|woman		
+131	1	annotationsDerived	noFE0F	12	5	97	5	119	36	79	90	12	5	97	5	119	36	79	90	woman walking: medium-dark skin tone	amble|gait|hike|man|medium-dark skin tone|pace|pedestrian|stride|stroll|walk|walking|woman		
+132	1	annotationsDerived	noFE0F	14	6	102	5	115	45	80	93	14	6	102	5	115	45	80	93	person running: light skin tone, facing right	facing|fast|hurry|light skin tone|marathon|move|person|quick|race|racing|right|run|rush|speed		
+133	1	annotationsDerived	noFE0F	6	6	102	5	114	26	32	37	6	6	102	5	114	26	32	37	man kneeling: facing right	facing|kneel|kneeling|knees|man|right		
+134	1	annotationsDerived	exact	9	8	99	7	116	32	75	83	9	8	99	7	116	32	75	83	merperson: medium-dark skin tone	creature|fairytale|folklore|medium-dark skin tone|merperson|ocean|sea|siren|trident		
+135	1	annotationsDerived	noFE0F	13	4	98	3	116	28	71	83	13	4	98	3	116	28	71	83	man golfing: light skin tone	ball|birdie|caddy|driving|golf|golfing|green|light skin tone|man|pga|putt|range|tee		
+136	1	annotations	exact	7	5	97	5	119	12	43	49	7	5	97	5	119	12	43	49	woman singer	actor|entertainer|rock|rockstar|singer|star|woman		
+137	1	annotationsDerived	noFE0F	7	6	102	5	119	52	56	62	7	6	102	5	119	52	56	62	woman kneeling: medium-light skin tone, facing right	facing|kneel|kneeling|knees|medium-light skin tone|right|woman		
+138	1	annotationsDerived	noFE0F	11	7	103	5	119	42	72	82	11	7	103	5	119	42	72	82	woman raising hand: medium-light skin tone	gesture|hand|here|know|me|medium-light skin tone|pick|question|raise|raising|woman		
+139	1	annotationsDerived	noFE0F	14	4	102	9	116	37	95	108	14	4	102	9	116	37	95	108	man getting massage: medium skin tone	face|getting|headache|man|massage|medium skin tone|relax|relaxing|salon|soothe|spa|tension|therapy|treatment		
+140	1	annotationsDerived	exact	7	9	97	6	119	29	62	68	7	9	97	6	119	29	62	68	office worker: dark skin tone	architect|business|dark skin tone|manager|office|white-collar|worker		
+141	1	annotations	exact	3	4	104	7	119	12	16	18	3	4	104	7	119	12	16	18	writing hand	hand|write|writing		
+142	1	annotations	noFE0F	12	7	102	6	119	8	69	80	12	7	102	6	119	8	69	80	man mage	fantasy|mage|magic|man|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard		
+143	1	annotations	noFE0F	3	6	116	5	119	20	18	20	3	6	116	5	119	20	18	20	woman wearing turban	turban|wearing|woman		
+144	1	annotations	exact	8	6	97	7	119	12	46	53	8	6	97	7	119	12	46	53	fearful face	afraid|anxious|blame|face|fear|fearful|scared|worried		
+145	1	annotationsDerived	exact	8	8	98	2	117	42	52	59	8	8	98	2	117	42	52	59	backhand index pointing up: dark skin tone	backhand|dark skin tone|finger|hand|index|point|pointing|up		
+146	1	annotationsDerived	exact	17	3	97	10	119	30	104	120	17	3	97	10	119	30	104	120	flexed biceps: light skin tone	arm|beast|bench|biceps|bodybuilder|bro|curls|flex|gains|gym|jacked|light skin tone|muscle|press|ripped|strong|weightlift		
+147	1	annotationsDerived	exact	9	4	104	5	115	31	63	71	9	4	104	5	115	31	63	71	leftwards hand: light skin tone	hand|handshake|hold|left|leftward|leftwards|light skin tone|reach|shake		
+148	1	annotationsDerived	exact	4	9	100	3	115	26	33	36	4	9	100	3	115	26	33	36	detective: light skin tone	detective|light skin tone|sleuth|spy		
+149	1	annotationsDerived	exact	9	6	97	4	115	30	58	66	9	6	97	4	115	30	58	66	pinching hand: light skin tone	amount|bit|fingers|hand|light skin tone|little|pinching|small|sort		
+150	1	annotationsDerived	exact	5	5	97	5	119	35	40	44	5	5	97	5	119	35	40	44	woman: medium skin tone, white hair	adult|lady|medium skin tone|white hair|woman		
+151	1	annotationsDerived	noFE0F	11	5	97	7	119	35	75	85	11	5	97	7	119	35	75	85	man walking: medium-light skin tone	amble|gait|hike|man|medium-light skin tone|pace|pedestrian|stride|stroll|walk|walking		
+152	1	annotationsDerived	exact	10	4	98	5	119	42	70	79	10	4	98	5	119	42	70	79	woman feeding baby: medium-light skin tone	baby|feed|feeding|medium-light skin tone|mom|mother|nanny|newborn|nursing|woman		
+153	1	annotationsDerived	exact	6	8	97	6	119	36	50	55	6	8	97	6	119	36	50	55	woman factory worker: dark skin tone	assembly|dark skin tone|factory|industrial|woman|worker		
+154	1	annotations	exact	8	5	97	4	116	10	44	51	8	5	97	4	116	10	44	51	baby angel	angel|baby|church|face|fairy|fairytale|fantasy|tale		
+155	1	annotations	exact	9	5	97	7	117	17	54	62	9	5	97	7	117	17	54	62	disappointed face	awful|blame|dejected|disappointed|face|fail|losing|sad|unhappy		
+156	1	annotationsDerived	exact	6	5	98	6	112	41	59	64	6	5	98	6	112	41	59	64	person: medium-dark skin tone, blond hair	blond|blond hair|blond-haired|human|medium-dark skin tone|person		
+157	1	annotations	exact	5	4	102	7	115	21	29	33	5	4	102	7	115	21	29	33	slightly smiling face	face|happy|slightly|smile|smiling		
+158	1	annotationsDerived	exact	5	13	97	5	119	45	51	55	5	13	97	5	119	45	51	55	woman in motorized wheelchair: dark skin tone	accessibility|dark skin tone|motorized|wheelchair|woman		
+159	1	annotationsDerived	exact	4	5	97	5	119	28	35	38	4	5	97	5	119	28	35	38	woman: medium-dark skin tone	adult|lady|medium-dark skin tone|woman		
+160	1	annotationsDerived	exact	9	4	98	5	115	19	56	64	9	4	98	5	115	19	56	64	ear: dark skin tone	body|dark skin tone|ear|ears|hear|hearing|listen|listening|sound		
+161	1	annotations	exact	8	6	97	7	115	12	42	49	8	6	97	7	115	12	42	49	grinning cat	animal|cat|face|grinning|mouth|open|smile|smiling		
+162	1	annotations	exact	5	4	98	5	108	10	26	30	5	4	98	5	108	10	26	30	light bulb	bulb|comic|electric|idea|light		
+163	1	annotationsDerived	exact	7	5	97	4	115	23	53	59	7	5	97	4	115	23	53	59	singer: light skin tone	actor|entertainer|light skin tone|rock|rockstar|singer|star		
+164	1	annotationsDerived	noFE0F	6	6	102	7	119	36	48	53	6	6	102	7	119	36	48	53	man in tuxedo: medium-dark skin tone	formal|groom|man|medium-dark skin tone|tuxedo|wedding		
+165	1	annotationsDerived	noFE0F	14	14	100	5	115	41	76	89	14	14	100	5	115	41	76	89	man running: dark skin tone, facing right	dark skin tone|facing|fast|hurry|man|marathon|move|quick|race|racing|right|run|rush|speed		
+166	1	annotationsDerived	noFE0F	7	10	98	5	119	35	60	66	7	10	98	5	119	35	60	66	woman guard: medium-light skin tone	buckingham|guard|helmet|london|medium-light skin tone|palace|woman		
+167	1	annotationsDerived	noFE0F	13	4	98	5	119	29	72	84	13	4	98	5	119	29	72	84	woman golfing: dark skin tone	ball|birdie|caddy|dark skin tone|driving|golf|golfing|green|pga|putt|range|tee|woman		
+168	1	annotations	exact	9	4	99	8	116	4	46	54	9	4	99	8	116	4	46	54	coin	coin|dollar|euro|gold|metal|money|rich|silver|treasure		
+169	1	annotationsDerived	exact	8	5	98	7	115	39	66	73	8	5	98	7	115	39	66	73	pregnant person: medium-light skin tone	belly|bloated|full|medium-light skin tone|overeat|person|pregnant|stuffed		
+170	1	annotationsDerived	exact	5	6	102	5	119	29	41	45	5	6	102	5	119	29	41	45	woman farmer: light skin tone	farmer|gardener|light skin tone|rancher|woman		
+171	1	annotations	noFE0F	4	4	102	3	115	13	20	23	4	4	102	3	115	13	20	23	frowning face	face|frown|frowning|sad		
+172	1	annotations	exact	6	4	98	4	108	3	23	28	6	4	98	4	108	3	23	28	leg	bent|foot|kick|knee|leg|limb		
+173	1	annotationsDerived	exact	5	11	101	12	116	25	53	57	5	11	101	12	116	25	53	57	mechanic: light skin tone	electrician|light skin tone|mechanic|plumber|tradesperson		
+174	1	annotationsDerived	noFE0F	12	7	97	5	119	38	110	121	12	7	97	5	119	38	110	121	woman frowning: medium-light skin tone	annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|medium-light skin tone|upset|woman		
+175	1	annotationsDerived	exact	6	13	97	21	109	43	51	56	6	13	97	21	109	43	51	56	ear with hearing aid: medium-dark skin tone	accessibility|aid|ear|hard|hearing|medium-dark skin tone		
+176	1	annotationsDerived	noFE0F	9	13	97	5	119	50	63	71	9	13	97	5	119	50	63	71	man with white cane: light skin tone, facing right	accessibility|blind|cane|facing|light skin tone|man|probing|right|white		
+177	1	annotationsDerived	noFE0F	13	5	98	6	119	41	82	94	13	5	98	6	119	41	82	94	woman construction worker: dark skin tone	build|construction|dark skin tone|fix|hardhat|hat|man|rebuild|remodel|repair|woman|work|worker		
+178	1	annotations	exact	12	5	99	3	119	12	65	76	12	5	99	3	119	12	65	76	shaking face	crazy|daze|earthquake|face|omg|panic|shaking|shock|surprise|vibrate|whoa|wow		
+179	1	annotationsDerived	exact	9	7	102	3	121	33	56	64	9	7	102	3	121	33	56	64	love-you gesture: light skin tone	fingers|gesture|hand|ILY|light skin tone|love|love-you|three|you		
+180	1	annotationsDerived	exact	12	6	98	4	116	28	60	71	12	6	98	4	116	28	60	71	palm up hand: dark skin tone	beckon|catch|come|dark skin tone|hand|hold|know|lift|me|offer|palm|tell		
+181	1	annotations	noFE0F	9	5	100	6	119	9	41	49	9	5	100	6	119	9	41	49	man genie	djinn|fantasy|genie|jinn|lamp|man|myth|rub|wishes		
+182	1	annotationsDerived	exact	16	10	97	3	116	29	89	104	16	10	97	3	116	29	89	104	folded hands: light skin tone	appreciate|ask|beg|blessed|bow|cmon|five|folded|gesture|hand|high|light skin tone|please|pray|thanks|thx		
+183	1	annotationsDerived	noFE0F	14	5	100	3	119	30	92	105	14	5	100	3	119	30	92	105	man shrugging: light skin tone	doubt|dunno|guess|idk|ignorance|indifference|knows|light skin tone|man|maybe|shrug|shrugging|whatever|who		
+184	1	annotationsDerived	noFE0F	5	5	106	6	115	28	42	46	5	5	106	6	115	28	42	46	judge: medium-dark skin tone	judge|justice|law|medium-dark skin tone|scales		
+185	1	annotations	exact	15	5	98	4	119	23	78	92	15	5	98	4	119	23	78	92	rightwards pushing hand	block|five|halt|hand|high|hold|pause|push|pushing|refuse|rightward|rightwards|slap|stop|wait		
+186	1	annotationsDerived	exact	4	5	97	6	112	35	36	39	4	5	97	6	112	35	36	39	person: light skin tone, curly hair	adult|curly hair|light skin tone|person		
+187	1	annotationsDerived	exact	5	8	98	4	115	41	42	46	5	8	98	4	115	41	42	46	person in suit levitating: dark skin tone	business|dark skin tone|levitating|person|suit		
+188	1	annotationsDerived	exact	9	3	98	7	121	26	66	74	9	3	98	7	121	26	66	74	boy: medium-dark skin tone	boy|bright-eyed|child|grandson|kid|medium-dark skin tone|son|young|younger		
+189	1	annotations	noFE0F	4	7	101	3	114	9	19	22	4	7	101	3	114	9	19	22	red heart	emotion|heart|love|red		
+190	1	annotationsDerived	exact	7	13	97	6	112	34	58	64	7	13	97	6	112	34	58	64	deaf person: medium-dark skin tone	accessibility|deaf|ear|gesture|hear|medium-dark skin tone|person		
+191	1	annotations	noFE0F	7	4	98	5	115	20	39	45	7	4	98	5	115	20	39	45	skull and crossbones	bone|crossbones|dead|death|face|monster|skull		
+192	1	annotationsDerived	exact	8	9	102	8	112	43	61	68	8	9	102	8	112	43	61	68	person gesturing NO: medium-light skin tone	forbidden|gesture|hand|medium-light skin tone|NO|not|person|prohibit		
+193	1	annotationsDerived	exact	7	4	99	5	83	30	40	46	7	4	99	5	83	30	40	46	call me hand: medium skin tone	call|hand|hang|loose|me|medium skin tone|Shaka		
+194	1	annotations	exact	12	3	49	4	120	13	68	79	12	3	49	4	120	13	68	79	growing heart	143|emotion|excited|growing|heart|heartpulse|ily|kisses|muah|nervous|pulse|xoxo		
+195	1	annotationsDerived	noFE0F	7	13	97	10	119	58	61	67	7	13	97	10	119	58	61	67	man in motorized wheelchair: light skin tone, facing right	accessibility|facing|light skin tone|man|motorized|right|wheelchair		
+196	1	annotationsDerived	exact	3	6	98	15	108	30	27	29	3	6	98	15	108	30	27	29	ballet dancer: light skin tone	ballet|dancer|light skin tone		
+197	1	annotationsDerived	exact	3	5	97	6	112	29	32	34	3	5	97	6	112	29	32	34	person: medium-dark skin tone	adult|medium-dark skin tone|person		
+198	1	annotationsDerived	exact	3	4	99	15	108	21	23	25	3	4	99	15	108	21	23	25	cook: light skin tone	chef|cook|light skin tone		
+199	1	annotationsDerived	exact	5	5	97	5	119	41	46	50	5	5	97	5	119	41	46	50	woman: medium-light skin tone, curly hair	adult|curly hair|lady|medium-light skin tone|woman		
+200	1	annotationsDerived	noFE0F	8	9	102	9	116	30	61	68	8	9	102	9	116	30	61	68	man swimming: medium skin tone	freestyle|man|medium skin tone|sport|swim|swimmer|swimming|triathlon		
+201	1	annotationsDerived	exact	12	14	100	6	119	20	80	91	12	14	100	6	119	20	80	91	mage: dark skin tone	dark skin tone|fantasy|mage|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard		
+202	1	annotationsDerived	exact	16	5	98	4	119	45	97	112	16	5	98	4	119	45	97	112	leftwards pushing hand: medium-dark skin tone	block|five|halt|hand|high|hold|leftward|leftwards|medium-dark skin tone|pause|push|pushing|refuse|slap|stop|wait		
+203	1	annotationsDerived	exact	10	7	98	5	115	30	70	79	10	7	98	5	115	30	70	79	person biking: light skin tone	bicycle|bicyclist|bike|biking|cycle|cyclist|light skin tone|person|riding|sport		
+204	1	annotationsDerived	exact	7	6	102	4	115	48	55	61	7	6	102	4	115	48	55	61	hand with fingers splayed: medium-dark skin tone	finger|fingers|hand|medium-dark skin tone|raised|splayed|stop		
+205	1	annotationsDerived	exact	8	9	102	9	116	33	64	71	8	9	102	9	116	33	64	71	person swimming: medium skin tone	freestyle|medium skin tone|person|sport|swim|swimmer|swimming|triathlon		
+206	1	annotationsDerived	noFE0F	7	10	98	6	112	26	51	57	7	10	98	6	112	26	51	57	man guard: light skin tone	buckingham|guard|helmet|light skin tone|london|man|palace		
+207	1	annotations	exact	7	5	97	4	115	10	41	47	7	5	97	4	115	10	41	47	man singer	actor|entertainer|man|rock|rockstar|singer|star		
+208	1	annotationsDerived	exact	6	2	60	3	121	35	41	46	6	2	60	3	121	35	41	46	heart hands: medium-light skin tone	<3|hands|heart|love|medium-light skin tone|you		
+209	1	annotationsDerived	noFE0F	8	3	98	7	118	40	69	76	8	3	98	7	118	40	69	76	man supervillain: medium-light skin tone	bad|criminal|evil|man|medium-light skin tone|superpower|supervillain|villain		
+210	1	annotations	exact	5	7	99	8	117	8	29	33	5	7	99	8	117	8	29	33	unlocked	cracked|lock|open|unlock|unlocked		
+211	1	annotationsDerived	exact	10	3	99	8	115	38	56	65	10	3	99	8	115	38	56	65	person with skullcap: medium skin tone	cap|Chinese|gua|guapi|hat|mao|medium skin tone|person|pi|skullcap		
+212	1	annotations	exact	10	5	100	5	119	10	54	63	10	5	100	5	119	10	54	63	woozy face	dizzy|drunk|eyes|face|intoxicated|mouth|tipsy|uneven|wavy|woozy		
+213	1	annotationsDerived	exact	8	8	98	5	114	53	63	70	8	8	98	5	114	53	63	70	backhand index pointing right: medium-light skin tone	backhand|finger|hand|index|medium-light skin tone|point|pointing|right		
+214	1	annotations	noFE0F	9	10	97	6	122	12	58	66	9	10	97	6	122	12	58	66	woman zombie	apocalypse|dead|halloween|horror|scary|undead|walking|woman|zombie		
+215	1	annotationsDerived	noFE0F	4	14	100	5	119	27	29	32	4	14	100	5	119	27	29	32	woman pilot: dark skin tone	dark skin tone|pilot|plane|woman		
+216	1	annotationsDerived	exact	9	14	100	5	115	31	65	73	9	14	100	5	115	31	65	73	rightwards hand: dark skin tone	dark skin tone|hand|handshake|hold|reach|right|rightward|rightwards|shake		
+217	1	annotationsDerived	noFE0F	4	3	109	5	112	32	34	37	4	3	109	5	112	32	34	37	man pilot: medium-dark skin tone	man|medium-dark skin tone|pilot|plane		
+218	1	annotations	exact	12	5	97	5	117	10	67	78	12	5	97	5	117	10	67	78	angry face	anger|angry|blame|face|feels|frustrated|mad|maddening|rage|shade|unhappy|upset		
+219	1	annotationsDerived	noFE0F	11	14	100	7	114	32	62	72	11	14	100	7	114	32	62	72	man raising hand: dark skin tone	dark skin tone|gesture|hand|here|know|man|me|pick|question|raise|raising		
+220	1	annotations	exact	3	6	97	10	99	6	27	29	3	6	97	10	99	6	27	29	abacus	abacus|calculation|calculator		
+221	1	annotations	exact	9	6	97	5	116	21	41	49	9	6	97	5	116	21	41	49	cat with tears of joy	animal|cat|face|joy|laugh|laughing|lol|tear|tears		
+222	1	annotationsDerived	noFE0F	5	9	100	3	115	36	42	46	5	9	100	3	115	36	42	46	man detective: medium-dark skin tone	detective|man|medium-dark skin tone|sleuth|spy		
+223	1	annotations	exact	11	5	97	5	115	12	63	73	11	5	97	5	115	12	63	73	pensive face	awful|bored|dejected|died|disappointed|face|losing|lost|pensive|sad|sucks		
+224	1	annotations	exact	13	5	100	4	116	23	71	83	13	5	100	4	116	23	71	83	smiling face with horns	demon|devil|evil|face|fairy|fairytale|fantasy|horns|purple|shade|smile|smiling|tale		
+225	1	annotationsDerived	noFE0F	5	14	100	3	109	28	35	39	5	14	100	3	109	28	35	39	man kneeling: dark skin tone	dark skin tone|kneel|kneeling|knees|man		
+226	1	annotations	exact	4	5	98	6	119	11	20	23	4	5	98	6	119	11	20	23	black heart	black|evil|heart|wicked		
+227	1	annotationsDerived	exact	12	7	97	5	117	39	111	122	12	7	97	5	117	39	111	122	person frowning: medium-light skin tone	annoyed|disappointed|disgruntled|disturbed|frown|frowning|frustrated|gesture|irritated|medium-light skin tone|person|upset		
+228	1	annotationsDerived	noFE0F	10	5	98	7	118	28	72	81	10	5	98	7	118	28	72	81	man vampire: light skin tone	blood|fangs|halloween|light skin tone|man|scary|supernatural|teeth|undead|vampire		
+229	1	annotations	exact	12	5	102	8	119	19	75	86	12	5	102	8	119	19	75	86	person tipping hand	fetch|flick|flip|gossip|hand|person|sarcasm|sarcastic|sassy|seriously|tipping|whatever		
+230	1	annotations	noFE0F	5	4	103	10	115	13	30	34	5	4	103	10	115	13	30	34	man superhero	good|hero|man|superhero|superpower		
+231	1	annotations	exact	3	6	102	7	114	6	21	23	3	6	102	7	114	6	21	23	farmer	farmer|gardener|rancher		
+232	1	annotations	exact	6	7	97	10	118	14	45	50	6	7	97	10	118	14	45	50	distorted face	anxiety|bloated|panic|shocked|surprised|vulnerable		
+233	1	annotations	exact	15	7	98	6	119	15	97	111	15	7	98	6	119	15	97	111	thought balloon	balloon|bubble|cartoon|cloud|comic|daydream|decisions|dream|idea|invent|invention|realize|think|thoughts|wonder		
+234	1	annotationsDerived	noFE0F	13	5	97	3	115	33	79	91	13	5	97	3	115	33	79	91	man facepalming: medium skin tone	again|bewilder|disbelief|exasperation|facepalm|man|medium skin tone|no|not|oh|omg|shock|smh		
+235	1	annotationsDerived	exact	8	9	97	5	115	50	75	82	8	9	97	5	115	50	75	82	handshake: medium-dark skin tone, medium skin tone	agreement|deal|hand|handshake|medium skin tone|medium-dark skin tone|meeting|shake		
+236	1	annotationsDerived	exact	13	5	98	6	119	42	90	102	13	5	98	6	119	42	90	102	construction worker: medium-dark skin tone	build|construction|fix|hardhat|hat|man|medium-dark skin tone|person|rebuild|remodel|repair|work|worker		
+237	1	annotations	exact	16	10	97	5	116	23	95	110	16	10	97	5	116	23	95	110	face holding back tears	admiration|aww|back|cry|embarrassed|face|feelings|grateful|gratitude|holding|joy|please|proud|resist|sad|tears		
+238	1	annotations	exact	14	6	97	7	115	20	78	91	14	6	97	7	115	20	78	91	speak-no-evil monkey	animal|evil|face|forbidden|gesture|monkey|no|not|oops|prohibited|quiet|secret|speak|stealth		
+239	1	annotationsDerived	exact	4	4	99	21	109	31	32	35	4	4	99	21	109	31	32	35	man cook: medium-dark skin tone	chef|cook|man|medium-dark skin tone		
+240	1	annotationsDerived	noFE0F	14	6	102	5	119	51	86	99	14	6	102	5	119	51	86	99	woman running: medium-light skin tone, facing right	facing|fast|hurry|marathon|medium-light skin tone|move|quick|race|racing|right|run|rush|speed|woman		
+241	1	annotations	exact	9	5	98	8	119	11	54	62	9	5	98	8	119	11	54	62	nail polish	bored|care|cosmetics|done|makeup|manicure|nail|polish|whatever		
+242	1	annotationsDerived	noFE0F	9	5	99	2	117	30	58	66	9	5	99	2	117	30	58	66	man climbing: medium skin tone	climb|climber|climbing|man|medium skin tone|mountain|rock|scale|up		
+243	1	annotations	noFE0F	4	1	49	3	111	3	11	14	4	1	49	3	111	3	11	14	eye	1|body|eye|one		
+244	0	unknown	none	0	0	0	0	0	0	0	0	18	6	98	5	119	63	135	152			women with bunny ears: medium-light skin tone, medium skin tone	bestie|bff|bunny|counterpart|dancer|double|ear|identical|medium skin tone|medium-light skin tone|pair|party|partying|people|soulmate|twin|twinsies|women
+245	1	annotations	exact	4	6	102	7	119	16	25	28	4	6	102	7	119	16	25	28	person in tuxedo	formal|person|tuxedo|wedding		
+246	1	annotationsDerived	exact	12	5	97	7	119	30	73	84	12	5	97	7	119	30	73	84	person walking: dark skin tone	amble|dark skin tone|gait|hike|man|pace|pedestrian|person|stride|stroll|walk|walking		
+247	1	annotationsDerived	noFE0F	11	12	100	5	119	30	81	91	11	12	100	5	119	30	81	91	woman pouting: light skin tone	disappointed|downtrodden|frown|grimace|light skin tone|pouting|scowl|sulk|upset|whine|woman		
+248	1	annotationsDerived	exact	8	5	99	7	114	33	54	61	8	5	99	7	114	33	54	61	person with crown: dark skin tone	crown|dark skin tone|monarch|noble|person|regal|royal|royalty		
+249	1	annotations	exact	14	11	100	4	119	24	95	108	14	11	100	4	119	24	95	108	face with raised eyebrow	disapproval|disbelief|distrust|emoji|eyebrow|face|hmm|mild|raised|skeptic|skeptical|skepticism|surprise|what		
+250	1	annotations	exact	9	3	49	4	120	17	54	62	9	3	49	4	120	17	54	62	heart with ribbon	143|anniversary|emotion|heart|ily|kisses|ribbon|valentine|xoxo		
+251	1	annotationsDerived	exact	13	8	97	3	119	29	91	103	13	8	97	3	119	29	91	103	ninja: medium-light skin tone	assassin|fight|fighter|hidden|medium-light skin tone|ninja|person|secret|skills|sly|soldier|stealth|war		
+252	1	annotationsDerived	noFE0F	10	3	101	5	119	27	71	80	10	3	101	5	119	27	71	80	woman elf: medium skin tone	elf|elves|enchantment|fantasy|folklore|magic|magical|medium skin tone|myth|woman		
+253	1	annotations	exact	3	4	102	9	108	16	24	26	3	4	102	9	108	16	24	26	left-facing fist	fist|left-facing|leftwards		
+254	1	annotationsDerived	noFE0F	4	16	109	5	119	32	34	37	4	16	109	5	119	32	34	37	woman standing: medium skin tone	medium skin tone|stand|standing|woman		
+255	1	annotationsDerived	exact	6	14	100	12	116	28	55	60	6	14	100	12	116	28	55	60	man mechanic: dark skin tone	dark skin tone|electrician|man|mechanic|plumber|tradesperson		
+256	1	annotations	exact	16	8	97	3	121	14	95	110	16	8	97	3	121	14	95	110	clapping hands	applause|approval|awesome|clap|congrats|congratulations|excited|good|great|hand|homie|job|nice|prayed|well|yay		
