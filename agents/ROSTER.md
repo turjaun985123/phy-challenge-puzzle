@@ -51,3 +51,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 028 | `experiments/028-filler-checksum/` | 247 complement as checksum over payloads |
 | 029 | `experiments/029-tone-histograms/` | Tone from grey histogram shape |
 | 030 | `experiments/030-synthesis/` | Construction audit, rank Batch 04 |
+
+## Batch 04 (seats 031–040, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 031 | `experiments/031-png-residual-channel/` | 16 unmatched cells, grey-rank/LSB scalars as k/d |
+| 032 | `experiments/032-mirror-point-algebra/` | Arm-B mirror point vs H bounded relations |
+| 033 | `experiments/033-second-channel-dz/` | Image encodes d or z directly (P6) |
+| 034 | `experiments/034-walk-extraction/` | Variable-step walks, all 256 starts |
+| 035 | `experiments/035-error-robust-canonicalization/` | Dead families on repaired transcription variants |
+| 036 | `experiments/036-toolchain-font-fingerprint/` | Per-glyph grey lookup, font rendering models |
+| 037 | `experiments/037-length-gap-channel/` | Mixed-radix cp-length + sel9-gap assemblies |
+| 038 | `experiments/038-permutation-rank/` | Lehmer windows, class/grey order ranks |
+| 039 | `experiments/039-sorted-set-gaps/` | Distinct base codepoints, presence bitsets |
+| 040 | `experiments/040-adversarial-synthesis/` | Role-assignment audit, rank Batch 05 |
