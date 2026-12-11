@@ -36,3 +36,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 018 | `experiments/018-equivalence-streams/` | 129-class structure, tone-as-index streams |
 | 019 | `experiments/019-meta-clue-closure/` | Meta-clue closure: bait or decoding, with evidence |
 | 020 | `experiments/020-construction-simulation/` | Simulate author's construction; rank Batch 03 |
+
+## Batch 03 (seats 021–030, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 021 | `experiments/021-sel9-transform/` | Complete sel9 transform family -> k/d |
+| 022 | `experiments/022-sel9-error-neighbourhood/` | 1-glyph/1-tone perturbations of sel9 rows |
+| 023 | `experiments/023-arm-a-assemblies/` | Arm-A streams/strides/folds as k/d |
+| 024 | `experiments/024-glyph-reidentification/` | Per-cell glyph re-ID vs transcription CSV |
+| 025 | `experiments/025-word-level-z/` | Word substitutions for signed-text recovery |
+| 026 | `experiments/026-strided-reads/` | Strided/diagonal/bit-plane reads as k/d |
+| 027 | `experiments/027-s-permutation/` | s order as data (Lehmer/rank/inversions) |
+| 028 | `experiments/028-filler-checksum/` | 247 complement as checksum over payloads |
+| 029 | `experiments/029-tone-histograms/` | Tone from grey histogram shape |
+| 030 | `experiments/030-synthesis/` | Construction audit, rank Batch 04 |
