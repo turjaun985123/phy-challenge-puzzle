@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  oracle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Oracle self-check
+        run: python3 tools/oracle.py
+      - name: Oracle tests
+        run: python3 tests/test_oracle.py
+      - name: Data integrity
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          data = json.load(open("data/puzzle.json"))
+          img = open("assets/puzzle.png", "rb").read()
+          assert hashlib.sha256(img).hexdigest() == data["image"]["sha256"]
+          assert img[:8] == b"\x89PNG\r\n\x1a\n"
+          print("data integrity OK", len(img), "bytes")
+          PY
+      - name: Experiments (if any)
+        run: |
+          shopt -s nullglob
+          for d in experiments/*/; do
+            if [ -f "$d/run.py" ]; then
+              echo "=== $d ==="
+              python3 "$d/run.py"
+            fi
+          done

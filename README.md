@@ -1,0 +1,45 @@
+# Phy Challenge — end-to-end analysis
+
+kTimesG's **Phy Challenge** (Bitcointalk, 2026-06-05): a whitepaper-parody signed
+message + a 2048×2048 spiral of 256 grey emojis around a gold coin.
+Prize **0.008 BTC (800,000 sats)** at
+`bc1qrpn28qa82uyjg37dvsz3w7wpm3kpdea957nm9p`.
+
+**Status: UNSOLVED. Hits: 0.** No private key, WIF, or reproducible final
+derivation is public (verified against sources 2026-12-11).
+
+## The one hard oracle
+
+Compressed pubkey recovered from the corrected signature:
+
+```
+02425afdd1716149faf414b6fdb96d5e7afc8ce42496042f4df559c80a7c6650eb
+```
+
+A candidate private key `d` solves the puzzle iff `d·G` compresses to that
+pubkey. `tools/oracle.py` implements exactly that check (pure Python
+secp256k1, no dependencies), plus signature decoding and public-key recovery
+from the signed text. Everything runs in **GitHub Actions CI only** — no local
+builds/tests.
+
+## Laws
+
+1. **Never commit or print a hitting private key / WIF.** A hit is reported to
+   the owner in chat only; scripts print `HIT` and a count, never the value.
+2. CI is the only judge. Claims need a green run on the exact commit.
+3. Community leads are labelled as leads, not facts. The author explicitly
+   rejected the Kangaroo / 80-bit-interval inference.
+4. No brute-force theatre: the author says the smart approach takes ~4 ms.
+   Structured candidate generation only, with attempt counts recorded.
+
+## Layout
+
+- `PUZZLE.md` — artifacts exactly as published, end to end
+- `HINTS.md` — every author hint in date order, with source links
+- `ANALYSIS.md` — what is proven, what is a lead, what is dead
+- `data/puzzle.json` — machine-readable constants
+- `assets/puzzle.png` — the 2048×2048 emoji spiral (sha256 in puzzle.json)
+- `tools/oracle.py` — candidate oracle + signature recovery
+- `tests/test_oracle.py` — CI gate
+- `agents/ROSTER.md` — the 10-agent attack batch, exclusive file ownership
+- `experiments/` — one directory per agent seat; each ships `run.py` + `FINDINGS.md`

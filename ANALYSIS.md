@@ -1,0 +1,53 @@
+# Analysis — proven / lead / dead
+
+## Proven (CI-checked in this repo)
+
+- Signature header 39, `r` full-width, `s` = 23 zero bytes + 9 significant
+  bytes `5b890b292ba1abd9b1`. Constructed, not random.
+- The corrected signature over the complete OP text recovers pubkey
+  `02425afd…6650eb` → the funded address. The oracle is exact.
+- ECDSA: `s = k⁻¹(z + r·d) mod n`. Whoever knows any two of {k, d} plus the
+  published (r, s, z) gets the third by direct algebra — milliseconds.
+  The 4 ms hint fits algebra, not search.
+- Backward construction is forced: to land a chosen tiny `s`, the author
+  must have chosen some of {k, d, message} after fixing `s`, solving for
+  the rest. Which quantity was solved for decides where the hidden data
+  lives (image → k? image → d? text tweaks → z?).
+
+## Leads (community, unconfirmed)
+
+- 9 significant `s` bytes as indices into the 256-emoji spiral; the nine
+  selected emojis' Unicode bytes read "inside-out" form a compressed point
+  `031dffd7ff0d400f…f68fe0d080f` (NotATether). The point's byte pattern
+  (repeated `0d40 0f` fragments) smells like reversed/nibble-flipped UTF-8
+  of emoji + skin-tone modifiers — plausible, not proven, and its role
+  (R? H = h·G? d itself?) is unknown.
+- 256 emojis = 256 byte values; two spiral arms A/B; draw orders in/out.
+- Phyllotaxis: golden-angle spiral, fractional parts of n·φ ("fractional",
+  "modular values", "spacestamps… measuring", "phylo-").
+- 🔀🔄 (deleted author post, reported second-hand): shuffle + rotate/repeat
+  applied to the small-`s` observation.
+- Skin-tone / gender / modifier stripping = "proof-of-equivalence":
+  emojis equivalent under normalization; the precise normalization is
+  easier than grayscale-to-tone.
+- Meta-clue `gvonys fhelucrM kbZ`; "This is a hint." as a hint; cracking-face
+  emoji; extra LF; PGP plaintext `.\n`.
+
+## Dead (do not re-run)
+
+- Kangaroo / interval DLP on the community point over ~80 bits: scanned
+  almost entirely by NotATether, nothing; author says it was never hinted.
+- Missing-char guesses E / A / H: it is `J`, settled.
+- Treating the PGP plaintext as the missing character: author denied it.
+
+## Open questions the batch must answer
+
+1. Exact signed-text bytes (which LF layout recovers the pubkey in CI)?
+2. Is the community emoji transcription correct, arm order included?
+3. Do the 9 `s` bytes index emojis (0- or 1-based, which arm/order), and
+   does "inside-out" reproduce the claimed point byte-for-byte?
+4. What is that point algebraically — R, d·G variant, k·G, or coincidence?
+5. Where does `k` (nonce) or `d` hide: emoji bytes, codepoints, positions,
+   skin tones, equivalence classes, geometry?
+6. PGP password (already mentioned where?) and what `.\n` instructs.
+7. Meta-clue decoding; cracking face; "This is a hint."

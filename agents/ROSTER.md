@@ -1,0 +1,23 @@
+# Agent roster — Batch 01 (10 seats)
+
+One coordinator, ten seats, exclusive file ownership: seat N writes only
+under `experiments/NNN-*/` (`run.py` + `FINDINGS.md`). Coordinator integrates,
+pushes once, watches CI, one consolidated fix round if red.
+
+Laws for every seat: CI-only verification (no local builds/tests), never
+print/commit a hitting key (print `HIT` + count only), record attempt counts,
+label community claims as claims, grep scripts for keyword-kwarg traps
+(`pass=` etc.) before push.
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 001 | `experiments/001-signature-algebra/` | Backward-construction algebra: which of k/d/z was solved for; candidate k/d formulas from published constants (φ, dates, s, r); nonce-recovery equations ready for any k candidate |
+| 002 | `experiments/002-emoji-transcription/` | Validate/re-derive the 256-emoji transcription (arms A/B, order, skin tones, duplicates); ship machine-readable CSV with confidence flags |
+| 003 | `experiments/003-s-index-selection/` | 9 s-bytes as indices (0/1-based, arm/order variants); reproduce or refute the claimed inside-out point byte-for-byte |
+| 004 | `experiments/004-phyllotaxis-geometry/` | Spiral geometry: golden angle, fractional parts of n·φ, measuring positions, 🔀🔄 shuffle/rotate permutations |
+| 005 | `experiments/005-equivalence-normalization/` | Skin-tone/gender/modifier stripping as proof-of-equivalence; equivalence-class counts → byte streams; the "precise normalization" |
+| 006 | `experiments/006-text-parody-diff/` | Word-by-word diff vs whitepaper abstract; swapped phrases as instructions/numbers; extra LF; `=================`; headline |
+| 007 | `experiments/007-pgp-hint/` | PGP symmetric decryption: password candidates already mentioned; verify `.\n`; what period+LF instructs; ASCII 8 / J incident |
+| 008 | `experiments/008-meta-clues/` | `gvonys fhelucrM kbZ`, "This is a hint.", cracking-face emoji, 🤔📦, deleted 🔀🔄 post |
+| 009 | `experiments/009-candidate-grind/` | Structured candidate generation (emoji bytes/codepoints/positions → k or d), bounded, counted, oracle-checked in CI |
+| 010 | `experiments/010-adversarial-synthesis/` | Audit dead ends (Kangaroo), 4 ms constraint, author's plausible 3-day construction, rank Batch 02 |
