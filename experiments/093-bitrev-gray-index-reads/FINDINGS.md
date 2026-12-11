@@ -106,7 +106,7 @@ headline H body match is printed, not asserted.
 | `C_arm_tonepack` | 16 × 2 × 17 × BE/LE | 1,088 |
 | `C_arm_alllow_structured` | 16 × 2 × 8 starts × BE/LE | 512 |
 | `C_arm_sel9` | 16 arm-A orders × 2 mappings × BE/LE | 32 |
-| **Total** | | **14,496** |
+| **Total** | | **14,528** |
 
 Unique ≤ generated **[PROVEN, arithmetic]**; oracle muls =
 unique + 2 controls, hard cap 15,000 asserted before the loop.

@@ -44,7 +44,7 @@ medium-dark=4, dark=5; first component of a pair value), and
 tone values 3-bit packed MSB-first.
 
 Candidate families (generated counts exact by construction,
-asserted below; total 14,496):
+asserted below; total 14,528):
   A_full_core_first: core 8 orders, first-low stream, every
     32-byte window (225 starts), big- and little-endian: 3,600.
   A_full_core_tonepack: core 8, 3-bit packed tone (96 bytes),
@@ -108,7 +108,7 @@ EXPECTED_GENERATED = {
     "C_arm_first": 6208,
     "C_arm_tonepack": 1088,
     "C_arm_alllow_structured": 512,
-    "C_arm_sel9": 32,
+    "C_arm_sel9": 64,
 }
 
 
@@ -428,7 +428,7 @@ def main():
             "generated count mismatch in " + family)
         total_generated += got
         print("family " + family + " generated=" + str(got))
-    assert total_generated == 14496
+    assert total_generated == 14528
     unique = len(candidates)
     muls = unique + 2
     print("generated=" + str(total_generated) + " unique=" + str(unique)
