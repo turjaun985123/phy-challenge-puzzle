@@ -21,3 +21,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 008 | `experiments/008-meta-clues/` | `gvonys fhelucrM kbZ`, "This is a hint.", cracking-face emoji, 🤔📦, deleted 🔀🔄 post |
 | 009 | `experiments/009-candidate-grind/` | Structured candidate generation (emoji bytes/codepoints/positions → k or d), bounded, counted, oracle-checked in CI |
 | 010 | `experiments/010-adversarial-synthesis/` | Audit dead ends (Kangaroo), 4 ms constraint, author's plausible 3-day construction, rank Batch 02 |
+
+## Batch 02 (seats 011–020, ordered 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 011 | `experiments/011-signed-bytes-source/` | Source-faithful signed-text variants (HTML/BBCode/archives/markup) |
+| 012 | `experiments/012-signed-bytes-digest/` | Digest constructions × layouts; PGP `.\n` LF semantics |
+| 013 | `experiments/013-k-from-image-streams/` | Full/arm low-byte streams, windows/rotations as k/d |
+| 014 | `experiments/014-k-complementary-247/` | Complementary 247 stream, shuffle/rotate permutations |
+| 015 | `experiments/015-inside-out-point-role/` | H point arithmetic relations, perturbation sensitivity |
+| 016 | `experiments/016-image-reextraction/` | Stdlib PNG decode, spiral geometry fit, tone diff vs CSV |
+| 017 | `experiments/017-canonical-rgi-grind/` | True RGI sequences, UTF-8/16/32 streams as k/d |
+| 018 | `experiments/018-equivalence-streams/` | 129-class structure, tone-as-index streams |
+| 019 | `experiments/019-meta-clue-closure/` | Meta-clue closure: bait or decoding, with evidence |
+| 020 | `experiments/020-construction-simulation/` | Simulate author's construction; rank Batch 03 |
