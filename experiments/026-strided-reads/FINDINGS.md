@@ -86,10 +86,10 @@ Families:
 | F4 golden (10 generators × 6 streams × 2 offsets × 2) | 240 |
 | F5 prime (16×6×2 + 16×2×2 + 6×2×4×2) | 352 |
 | F6 bit-plane (64 full + 64 arm-tiled + 64 A±B + 32 all_cp + 32 interleaved) | 256 |
-| F7 nibble (512 full windows + 64 arm + 96 strided) | 672 |
-| **Total generated** | **11,488** |
+| F7 nibble (512 full windows + 32 arm + 96 strided) | 640 |
+| **Total generated** | **11,456** |
 
-Unique scalars ≤ 11,488 after global dedup (duplicates across
+Unique scalars ≤ 11,456 after global dedup (duplicates across
 families, e.g. diagonal step 137 ≡ 9 on a 128-arm, are counted as
 generated, checked once). Oracle muls = unique + 3 controls,
 **hard cap 12,000 asserted before the loop** — seat 013's budget,
@@ -102,7 +102,7 @@ hits_k/hits_d/hits, elapsed seconds.
 
 **UNVERIFIED until CI runs this exact file** (no local execution,
 per law). Expected: `control_ok=True`,
-`headline_body_match=True`, `generated=11488`, `unique<=11488`,
+`headline_body_match=True`, `generated=11456`, `unique<=11456`,
 `oracle_muls<=11491`, and either `hits=0` — excluding every
 codepoint-strided (2–9, any emoji-boundary start), emoji-strided,
 diagonal, golden-step, prime-index, bit-plane and nibble-stream
