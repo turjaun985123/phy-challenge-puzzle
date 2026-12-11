@@ -197,3 +197,24 @@
 - **Synthesis (050):** strict no-useless-info stays falsified (4/15
   unassigned); author-question + park pack drafted, author NOT contacted;
   Batch 06 ranking in experiments/050 FINDINGS.
+
+## Batch 06 results (CI run 48836733640, green first push, head bf1b115)
+
+- **Key hits: 0.** Still UNSOLVED. ~84k generated candidates this batch.
+- **Dead families:** H y-coordinate closure (051: 6,006 generated /
+  5,261 unique), structural bitmask (052: 5,878/4,572), novelty
+  bitstreams (053: 6,057/3,312; class counts 153/129 confirmed),
+  r/hash160/pubx selectors+pads (054: 5,538 raw/1,888 unique),
+  name-token dictionary ids (055: 3,968/2,792), class-size stream
+  (056: 20,928/10,245), class-representative stream (057:
+  20,880/10,518), PGP packet selectors/pads (058: 11,428/6,359),
+  quantized coordinate streams (060: 5,276/4,438) — all hits=0 as
+  k and d, conditional on transcription where applicable.
+- **Transcription adjudication (059):** full-256 internal census;
+  suspects arm A=2, arm B=5, sel9 all clean; repair assemblies
+  1,156 generated / 1,096 unique hits=0. Remaining error, if any,
+  would be coherent (invisible internally); no glyph-ID claim.
+- **Synthesis (060):** 4/15 elements still unassigned, P1 lead,
+  P5 weakened, P6 strengthened; park criteria not met and owner
+  standing order overrides parking. Batch 07 ranking in
+  experiments/060 FINDINGS.

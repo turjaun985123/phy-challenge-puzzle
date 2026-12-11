@@ -16,6 +16,7 @@ Batch 02 (CI 48826032648 green) added: signed bytes still unrecovered after >36k
 Batch 03 (CI 48829006570 green) added: sel9-transform/error, arm-A, strided, s-permutation, word-level-z (>54k signed variants), filler-checksum and tone-histogram families all dead; glyph shape re-ID pipeline invalid; arm-A rejection-sampling fingerprint strengthened (1/852 unrestricted successes all-odd). Key hits still 0. Standing order: batches continue until solved.
 Batch 04 (CI 48831411641 green) added: PNG residual, mirror-point, second-channel d/z, exhaustive walks, canonicalization rerun, toolchain/font gate, length/gap, permutation-rank and sorted-set families all dead; strict 'no useless information' falsified conditional on dead list. Key hits still 0.
 Batch 05 (CI 48833894758 green) added: SMF/forum z (>64k signed variants dead), pair-bit/metadata/point-algebra/modal-grey/phrase-spec families dead, MITM search over 35,056,500 transcription-error combos hits=0, author-corpus priors tested. Key hits still 0.
+Batch 06 (CI 48836733640 green first push) added: H-y-coordinate, structural-bitmask, novelty-bitstream, r/hash160-selector, name-token, class-size, class-representative, PGP-packet-selector and coordinate-quantization families dead (~84k generated); full-256 adjudication census suspects A=2/B=5, sel9 clean. Key hits still 0.
 
 ## The one hard oracle
 
