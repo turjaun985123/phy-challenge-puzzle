@@ -126,3 +126,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 078 | `experiments/078-mean-grey-stream/` | Per-cell mean-grey byte stream |
 | 079 | `experiments/079-h-selector-depth3/` | H-selector depth 3 and arm-restricted forms |
 | 080 | `experiments/080-synthesis-batch09/` | Synthesis, prefix-integral family, rank Batch 09 |
+
+## Batch 09 (seats 081–090, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 081 | `experiments/081-rendered-template-ground-truth/` | Rendered-template transcription ground truth, gated |
+| 082 | `experiments/082-seeded-rng-generation/` | Seeded RNG generation-script reconstruction |
+| 083 | `experiments/083-bbox-streams/` | Bbox corner/dimension quantized streams |
+| 084 | `experiments/084-h-bitmask-selection/` | H-bitmask subset selection |
+| 085 | `experiments/085-colour-channel-streams/` | Per-channel colour mean streams |
+| 086 | `experiments/086-geometric-arm-pairing/` | Geometric nearest-neighbour arm pairing |
+| 087 | `experiments/087-unicode-normalization/` | Unicode normalization-form streams |
+| 088 | `experiments/088-wallet-format-z/` | Wallet signing-format z census (non-BIP) |
+| 089 | `experiments/089-angular-sector-streams/` | Angular sector/turn-index streams |
+| 090 | `experiments/090-synthesis-batch10/` | Synthesis, third-one audit, rank Batch 10 |
