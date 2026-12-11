@@ -96,3 +96,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 058 | `experiments/058-pgp-packet-selectors/` | PGP packet bytes as selectors/pads |
 | 059 | `experiments/059-transcription-adjudication/` | Full-256 transcription adjudication census |
 | 060 | `experiments/060-synthesis-batch07/` | Synthesis, park evaluation, rank Batch 07 |
+
+## Batch 07 (seats 061–070, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 061 | `experiments/061-exact-age-cldr/` | Exact Age/CLDR data streams as k/d |
+| 062 | `experiments/062-second-transcription/` | Second transcription source cross-check |
+| 063 | `experiments/063-centroid-residuals/` | Measured centroid residual coordinate quantization |
+| 064 | `experiments/064-coin-interior/` | Coin-interior pixel channel |
+| 065 | `experiments/065-headline-date-params/` | Headline/date as extraction parameters, pre-registered grid |
+| 066 | `experiments/066-generation-script/` | Author generation-script reconstruction |
+| 067 | `experiments/067-z-raw-views/` | z via raw SMF views/archive captures |
+| 068 | `experiments/068-equivalence-graph/` | Equivalence-graph edge/degree streams |
+| 069 | `experiments/069-png-filter-idat/` | PNG scanline-filter/IDAT byte streams |
+| 070 | `experiments/070-synthesis-batch08/` | Synthesis, P5/P6 re-rank, rank Batch 08 |
