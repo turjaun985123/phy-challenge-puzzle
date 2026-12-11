@@ -200,7 +200,7 @@ def anchors():
     assert sum(1 for p in AUTHOR_PAGES_3_7 if p[2] != 0) == 6
     assert AUTHOR_PAGES_3_7[4][2] == 67146555
     assert CONTEXT[0][0] == 74 and CONTEXT[0][0] < 83
-    assert len(META) == 16 and len(set(META.lower())) == 16
+    assert len(META) == 17 and len(set(META.lower())) == 17
     assert EXPECTED_TOTAL == 210
     return r_point, q_point
 

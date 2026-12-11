@@ -168,13 +168,13 @@ Anchors asserted in `run.py`: header 39; `s` 9 bytes all
 odd/distinct; sel9 positions and arm A; sel9 low bytes == H body,
 H on-curve; arms 128/128; `mul_jac(1)` == generator; R point
 x == r; census shape (8 author posts, offsets 40–120 increasing,
-1 new, 6 msg-identified, quoted reply 74 < 83); meta-clue 16
+1 new, 6 msg-identified, quoted reply 74 < 83); meta-clue 17
 letters all distinct.
 
 | Family | Construction | Generated |
 |---|---|---|
 | `recovered_number_grid` | 3 first-codepoint streams (full/armA/armB) × 9 recovered-page numbers as offsets (12, 15, 23, 34, 72, 85, 99, 124, 184) × strides (2, 3, 13) × byte-shifts (0, 13); 32 bytes collect-then-step wrapping, big-endian | 162 |
-| `metaclue_three_op_indices` | 8 operation combinations (reversal × rot13 × atbash — the two guessed operations plus a third) on the 16 meta letters; a1z26 values as transcription positions in 3 modes (value, value+230, 257−value); first-codepoint low bytes, forward/reversed, zero-padded to 32 | 48 |
+| `metaclue_three_op_indices` | 8 operation combinations (reversal × rot13 × atbash — the two guessed operations plus a third) on the 17 meta letters; a1z26 values as transcription positions in 3 modes (value, value+230, 257−value); first-codepoint low bytes, forward/reversed, zero-padded to 32 | 48 |
 
 Total generated **210** (asserted); unique printed by CI. Each
 unique candidate is checked in three roles: `k`
