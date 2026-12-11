@@ -59,13 +59,13 @@ pubkey). Global dedup by scalar value; zero values skipped.
 | Family | Construction | Generated |
 |---|---|---:|
 | `chan_window` | 8 channels × every 32-byte window over full (225) + arm A (97) + arm B (97) + reversed full (225), BE+LE | 10,304 |
-| `interleaved` | glyph-aligned pairs (`kw_count,total_kw_chars`), (`first_kw_len,first_kw_initial`), (`tts_len,total_kw_chars`), (`kw_count,tts_len`) stride 2 (241 each) + quad (`kw_count,first_kw_len,tts_len,total_kw_chars`) stride 4 (121), BE+LE | 2,170 |
+| `interleaved` | glyph-aligned pairs (`kw_count,total_kw_chars`), (`first_kw_len,first_kw_initial`), (`tts_len,total_kw_chars`), (`kw_count,tts_len`) stride 2 (241 each) + quad (`kw_count,first_kw_len,tts_len,total_kw_chars`) stride 4 (121), BE+LE | 2,426 |
 | `sel9` | sel9 channel bytes tiled / pad-right / pad-left, s-order + ascending + reversed s-order (3×8×3×2), plus pair/quad tiles in s/ascending order (2×5×2) | 164 |
 | `sorted_lowbyte` | sort rows by `kw_count` / `total_kw_chars` / `tts_len` / `first_kw_initial` (ties by index), read base-codepoint low bytes, 4 × 225 × BE+LE | 1,800 |
 | `whole_fold` | per channel over full/arm A/arm B: whole-stream integer BE+LE + XOR fold to 32 BE+LE (8×3×4) | 96 |
 | `alt_window` | repair-table windows covering an unknown row only (146 starts per channel: full 54 + arm A 5 + arm B 33 + reversed 54), 8 × 146 × BE+LE | 2,336 |
 | `alt_whole_fold` | `whole_fold` on the repair table | 96 |
-| **Total** | asserted in code; unique ≤ generated, oracle muls = unique, well under the 25k cap | **16,966** |
+| **Total** | asserted in code; unique ≤ generated, oracle muls = unique, well under the 25k cap | **17,222** |
 
 Controls asserted only on proven invariants plus table integrity:
 header 39, sel9 = [11, 41, 43, 91, 137, 161, 171, 177, 217], sel9

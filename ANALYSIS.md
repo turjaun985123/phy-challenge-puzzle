@@ -247,3 +247,28 @@
   coin/headline/date repairs exhausted; pipeline order P1 > P6 > P5
   (P5/P6 swap executed); park not triggered and standing order
   overrides. Batch 08 ranking in experiments/070 FINDINGS.
+
+## Batch 08 results (CI run 48847537898, green, head 4096624; reds 48843992305 seat 072 recid out-of-field, 48845989841 seat 075 count assert, fix rounds green)
+
+- **Key hits: 0.** Still UNSOLVED. 367,406 generated (seat 073 repair
+  cross-product 210,576 counted in) / ~123k unique checks; all 80
+  experiments ran.
+- **Dead families:** codepoint deltas (071: 29,492/15,868), BIP322/
+  signing-standard z (072: 6,020 generated / 5,353 unique z, recids
+  0/1 only since r+N>=P; cumulative signed dead >73k), non-RGI rows
+  9/52/244 repair core families (073: 153 repairs, 351
+  transcriptions, 19,562 unique), 16-bit formula coords (074:
+  23,152/19,192), CLDR keywords (075: 17,222 generated, coverage
+  253/256 exact CLDR 47-49, rows 9/52/244 unknown), modifier
+  position/component (076: 22,032/13,669), author-census parameters
+  (077: 24 posts censused, 9,160/8,852), mean-grey stream (078:
+  21,624/10,444, cells 252/256), H-selector depth3 capped +
+  arm depths (079: 20,400/9,928), prefix-integral streams (080:
+  7,728/7,728) — all hits=0.
+- **New author statement (077):** "The third one helps as well."
+  opens the 2026-09-15 post (msg67146555); referent not in
+  obtainable record. Census complete over obtainable record only
+  (thread pages 3-7 uncensused); cracking face still open.
+- **Synthesis (080):** 4/15 unassigned, P1 > P6 > P5 stands, park
+  not triggered and standing order overrides. Batch 09 ranking in
+  experiments/080 FINDINGS.
