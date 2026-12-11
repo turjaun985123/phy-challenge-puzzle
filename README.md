@@ -12,7 +12,7 @@ Batch 01 (10 seats, CI run 48822720424 green) proved two sub-results:
 the community inside-out point is reproduced byte-for-byte from the
 transcription (seat 003), and the PGP hint decrypts with password
 `already mentioned` to plaintext `2e0a` (`.\n`), MDC-verified (seat 007).
-Exact signed-text bytes and the point's algebraic role remain open.
+Batch 02 (CI 48826032648 green) added: signed bytes still unrecovered after >36k variants, all contiguous k-stream windows dead, meta-clue closed as bait, spiral geometry pixel-confirmed (in-out order), tone-vs-grey correlation chance-level. Key hits still 0.
 
 ## The one hard oracle
 

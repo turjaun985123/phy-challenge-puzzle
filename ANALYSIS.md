@@ -88,3 +88,33 @@
    skin tones, equivalence classes, geometry?
 6. PGP password (already mentioned where?) and what `.\n` instructs.
 7. Meta-clue decoding; cracking face; "This is a hint."
+
+## Batch 02 results (CI run 48826032648, green, head e953dc0; first push 48825584416 red, seat 019 base64 length bug, fix round green)
+
+- **Key hits: 0** across ~140k counted attempts. Still UNSOLVED.
+- **Signed bytes still not recovered (011+012):** +8,975 source-faithful
+  variants (HTML/BBCode/markup/wrap/single-break/dash subsets) and +14,351
+  digest×layout pairs (prefix/varint/single-hash/raw/reversed-z, PGP `.\n`
+  LF semantics), all hits=0. Cumulative dead space now >36k variants.
+- **k-stream windows dead (013+014+017+018):** every contiguous 32-byte
+  low-byte window/rotation of full/arm streams (11,724 unique), complementary
+  247 under shuffle/rotate families (9,401 attempts), RGI UTF-8/16/32 streams
+  (1,978 unique), equivalence/class-id/tone-rank streams (3,268 unique) —
+  none is k (r-match) or d (oracle), conditional on transcription fidelity.
+- **H role: no small relation (015):** 3,996 bounded combos a·H+b·Q/R/G,
+  scaled/small-shift/perturbation checks — notable=0. H is not checksum-like
+  (zero redundancy, byte-local errors, ~50% on-curve under perturbation).
+- **Geometry proven, tone-grey dead (016):** stdlib PNG decode; phyllotaxis
+  sqrt spiral sign=-1 covers 240/256 cells, spearman(n, radius)=0.9978 —
+  in-out draw order confirmed from pixels. But tone-vs-grey correlation is
+  chance-level under all 6 order mappings (same-base concordance 0.493,
+  quantile agreement 0.195 ≈ chance): mean grey does NOT encode skin tone
+  simply, or transcription tones are largely wrong.
+- **129-class pow2+1 dead (018):** pair deficit 176, 89 singletons, one
+  66-member class — 129 = 128+1 is coincidence, not structure.
+- **Meta-clue CLOSED AS BAIT (019):** pre-registered mechanical verdict,
+  10,835 attempts, no trigger fired. Retire `gvonys fhelucrM kbZ`.
+- **Construction fingerprint (020):** all 9 s-bytes odd ⇒ all s-selected
+  emojis sit on arm A (p=2^-9 if uniform); H on-curve+32-byte length costs
+  author ~33 rejection tries; sel9-transform and arm-A assembly families
+  survive, fold/bit families are transcription-error-fragile.
