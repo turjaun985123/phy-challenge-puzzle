@@ -307,3 +307,31 @@
   most literal (quoted-list/third-hint) UNTESTABLE_RECORD; third-emoji
   CHRONOLOGY_DEAD; add Q10 (referent) to unposted author pack.
   Batch 10 ranking in experiments/090 FINDINGS.
+
+## Batch 10 results (CI run 48869482104, green, head 25e4eee; reds 48858911004 + 48861352489 seat 091 meta-clue 17-letter count, 48864285388 seat 093 swap_bit_pairs7 not a permutation, 48866366662 seat 093 C_arm_sel9 count)
+
+- **Key hits: 0.** Still UNSOLVED. 143,589 generated / 122,378 unique
+  checks; all 100 experiments ran.
+- **Quoted context RECOVERED (091):** SMF wap2 view returns full text
+  replies 40-120 (thread 121 posts, 3 deleted). msg67146555 quotes
+  KarTonP "This phrase provides two clues right away" re meta-clue:
+  "The third one helps as well" = meta-clue phrase provides three
+  step-clues; seat 019 close-as-bait reopens on its own condition.
+  Pages 3-7 census complete: 8 author posts, 1 new (2026-09-06 slop
+  post, no hint), census 16->17, no author post after 2026-11-18.
+  "This is a hint." (2026-09-23) immediately follows detechs c-ratio
+  post (c=d/k, test c*R==Q) — c as encoded unknown untested as role.
+  Seat candidates 210 generated / 178 unique hits=0 (k/d/c roles).
+- **Dead families:** prior-puzzle script transfer (092: script
+  unobtainable, OR-embed form verified vs prior pubkey in CI,
+  12,617/12,542), bitrev/Gray index reads (093: 14,528/13,462),
+  matrix transpose/anti-diagonal (094: 21,564/18,358), name alpha
+  rank (095: 8,904/7,885; rho full -0.2074), class-representative
+  glyph (096: 28,492/27,360), ZWJ segment lengths (097:
+  12,592/7,548), ink coverage (098: 18,054/12,017, cells 252/256),
+  three-artifact combination (099: 16,324/16,324, z_hits=0),
+  prime-modulus residues (100: 10,304/6,704) — all hits=0.
+- **Synthesis (100):** 4/15 unassigned, P1 > P6 > P5 stands, park
+  not triggered and standing order overrides. Batch 11 ranking in
+  experiments/100 FINDINGS — note seat 091 leads (meta-clue three
+  step-clues, c-role) postdate that ranking and should pre-empt.
