@@ -356,7 +356,7 @@ def pgp_subsets():
     assert salt.hex() == "5708258122f19519"
     count_octet = skesk_body[12:13]
     assert count_octet == b"\xff"
-    assert raw[15] == 0xD2 and raw[16] == 37
+    assert raw[15] == 0xD2 and raw[16] == 0x37
     seipd_raw = raw[15:72]
     seipd_body = raw[17:72]
     assert seipd_body[0] == 1
