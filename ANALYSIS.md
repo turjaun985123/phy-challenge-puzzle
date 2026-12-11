@@ -218,3 +218,32 @@
   P5 weakened, P6 strengthened; park criteria not met and owner
   standing order overrides parking. Batch 07 ranking in
   experiments/060 FINDINGS.
+
+## Batch 07 results (CI run 48840305795, green first push, head d76f4ec)
+
+- **Key hits: 0.** Still UNSOLVED. 85,539 generated / 69,332 unique
+  checks this batch; all 70 experiments ran.
+- **Dead families:** exact Age/CLDR streams (061: 10,774/10,191;
+  Age exact, CLDR rank table 15.1 with 17.0 supplement, 5 ranks
+  unknown=0), alternate reading orders (062: 204/167; only baseline
+  reproduces H), centroid residuals (063: 15,921 unique,
+  structured_flag=False, perm p>=0.18), coin interior (064:
+  19,184 attempts/17,989 unique), headline/date parameters (065:
+  8,712 unique), generation-script rank transforms (066: 7,812/
+  5,176; ordered slice/sorted/library REJECTED, max |rho|=0.2074
+  name_alpha weak signal), raw-view/archive z (067: 2,748 variants/
+  2,563 unique; cumulative signed dead >67k), equivalence graph
+  (068: 7,900/5,255; 100 edges, tone/vs edges 0), PNG filter/IDAT
+  (069: 7,844/2,140), H-selector iteration (070: 4,440/1,218).
+- **Transcription facts:** no independent second transcription
+  obtainable (062; source anchors 16/16 agree, sel9 9/9); rows
+  9/52/244 as transcribed are not RGI in Emoji 17.0 (061), matching
+  their reconstructed-unverified notes.
+- **PNG facts:** IHDR 2048x2048 RGBA8 non-interlaced; chunks =
+  IHDR + 412 IDAT + IEND only (no ancillary chunks); every one of
+  2048 scanlines uses filter type 2 (Up), entropy 0 (063/064/069).
+- **Synthesis (070, now unconditional):** strict no-useless-info
+  FALSIFIED, 4/15 unassigned (headline, date, coin, cracking face),
+  coin/headline/date repairs exhausted; pipeline order P1 > P6 > P5
+  (P5/P6 swap executed); park not triggered and standing order
+  overrides. Batch 08 ranking in experiments/070 FINDINGS.

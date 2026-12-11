@@ -17,6 +17,7 @@ Batch 03 (CI 48829006570 green) added: sel9-transform/error, arm-A, strided, s-p
 Batch 04 (CI 48831411641 green) added: PNG residual, mirror-point, second-channel d/z, exhaustive walks, canonicalization rerun, toolchain/font gate, length/gap, permutation-rank and sorted-set families all dead; strict 'no useless information' falsified conditional on dead list. Key hits still 0.
 Batch 05 (CI 48833894758 green) added: SMF/forum z (>64k signed variants dead), pair-bit/metadata/point-algebra/modal-grey/phrase-spec families dead, MITM search over 35,056,500 transcription-error combos hits=0, author-corpus priors tested. Key hits still 0.
 Batch 06 (CI 48836733640 green first push) added: H-y-coordinate, structural-bitmask, novelty-bitstream, r/hash160-selector, name-token, class-size, class-representative, PGP-packet-selector and coordinate-quantization families dead (~84k generated); full-256 adjudication census suspects A=2/B=5, sel9 clean. Key hits still 0.
+Batch 07 (CI 48840305795 green first push) added: exact Age/CLDR, alternate-order, centroid-residual, coin-interior, headline/date-parameter, generation-script, raw-view z, equivalence-graph, PNG filter/IDAT and H-selector families dead (85,539 generated / 69,332 unique); no independent second transcription exists; rows 9/52/244 not RGI as transcribed; all 2048 PNG scanlines use filter type 2. Key hits still 0.
 
 ## The one hard oracle
 
