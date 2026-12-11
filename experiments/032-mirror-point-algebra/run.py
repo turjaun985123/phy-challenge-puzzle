@@ -2,7 +2,7 @@
 """Seat 032: mirror-point algebra (arm-B neighbours of sel9).
 
 Proven input (seat 003): the 9 significant s bytes are 1-based
-positions 11, 41, 43, 91, 137, 161, 171, 217 into the in-out A,B
+positions 11, 41, 43, 91, 137, 161, 171, 177, 217 into the in-out A,B
 draw order, all odd (arm A); read in ascending draw order, one low
 byte per codepoint, they give the 32-byte body of H (prefix 03,
 on-curve). Seat 015 found no small relation among H, Q, R, G.
@@ -145,7 +145,7 @@ for pos in range(1, 257):
 assert HEADER == 39
 assert len(S_BYTES) == 9 and len(set(S_BYTES)) == 9
 assert all(b % 2 == 1 for b in S_BYTES)
-assert SEL == [11, 41, 43, 91, 137, 161, 171, 217]
+assert SEL == [11, 41, 43, 91, 137, 161, 171, 177, 217]
 assert counted_mul(1) == oracle.G
 assert not oracle.is_hit(1)
 

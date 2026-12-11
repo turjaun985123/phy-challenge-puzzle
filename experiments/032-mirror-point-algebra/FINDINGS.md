@@ -10,7 +10,7 @@ body (a body is itself a scalar candidate), never its label.
 ## Hypothesis
 
 Seat 003 proved the reading rules: the 9 significant `s` bytes are
-1-based positions (11, 41, 43, 91, 137, 161, 171, 217) into the
+1-based positions (11, 41, 43, 91, 137, 161, 171, 177, 217) into the
 in-out A,B draw order, all odd (arm A); ascending draw order, one
 low byte per codepoint, gives exactly the 32-byte body of H
 (prefix `03`, on-curve). Seat 015 found no small relation among
