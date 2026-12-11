@@ -235,8 +235,8 @@ def arm_orders():
                   lambda i: ((i & 0x15) << 1) | ((i >> 1) & 0x15)
                   | (i & 0x40)))
     named.append(("swap_bit_pairs7",
-                  lambda i: ((((i & 0x33) << 2) | ((i >> 2) & 0x33))
-                             & 0x3F) | (i & 0x40)))
+                  lambda i: ((i & 0x03) << 2) | ((i >> 2) & 0x03)
+                  | (i & 0x70)))
     named.append(("xor_7f", lambda i: i ^ 0x7F))
     named.append(("bitrev7_then_gray_enc",
                   lambda i: gray_enc(rev_bits(i, 7))))
