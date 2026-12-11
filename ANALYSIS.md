@@ -335,3 +335,34 @@
   not triggered and standing order overrides. Batch 11 ranking in
   experiments/100 FINDINGS — note seat 091 leads (meta-clue three
   step-clues, c-role) postdate that ranking and should pre-empt.
+
+## Batch 11 results (CI run 48876328033, green first push, head 870a1c7; all 110 experiments ran, 19m12s)
+
+- **Key hits: 0.** Still UNSOLVED. 163,217 generated (seat 104 base
+  count; 173,074 with its c/c^-1/-c expansion) / 90,257 unique checks
+  (104 counted expanded). Meta/c leads pre-empted per seat 091.
+- **Phrase shape corrected:** `gvonys fhelucrM kbZ` is 17 letters,
+  words **6-8-3**, not 6-7-3/16 as seats 008/019 prose stated (their
+  code used the real string; 6-7-3 trigram/anagram arithmetic needs
+  re-reading). Capitals word-final M=13, Z=26; rot13 swaps capitals.
+- **Dead families:** meta steps1-2 reversal x half/rot operations
+  (101: 2,940/2,705, k/d/c), meta third-step 3-step pipelines
+  (102: 1,868/1,868, k/d/c), c-role core dead-k families
+  (103: 9,316/8,118, c/-c/c^-1/-c^-1), c-role sel9/arm-A/H
+  (104: 5,959 base/5,272, expanded 15,207 unique vs R), meta
+  extraction parameters (105: 14,214/12,800, k/d/c),
+  second-difference streams (107: 74,480/14,584, k/d/c), ZWJ
+  segment-head/tail (108: 14,976/14,796, k/d/c), adjacent-row
+  edit-distance (109: 31,736/15,234, k/d/c), equivalence
+  recurrence-gap (110: 7,728/4,945, k/d/c) — all hits=0.
+- **Template gate still invalid (106):** derivation infeasible under
+  seat constraints (no local execution, CI stdlib/no-fetch); pinned
+  licensed sources Twemoji v17.0.3 (CC BY 4.0 graphics) and Noto
+  Emoji 2.057 (OFL/Apache split) + exact rerun contract shipped;
+  glyph_claims=0. Transcription truth remains open.
+- **Synthesis (110):** 4/15 unassigned, P1 > P6 > P5 stands with
+  secret roles k/d/c + meta-step overlay; meta/c verdict criteria
+  pre-registered (neither retired by Batch 11 negatives alone);
+  park not triggered, standing order overrides. Batch 12 ranking
+  in experiments/110 FINDINGS (111 c-role H-selector/bitmask
+  residue, 112 meta-letter arm interleavings first).

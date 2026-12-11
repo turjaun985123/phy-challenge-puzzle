@@ -22,6 +22,7 @@ Batch 07 (CI 48840305795 green first push) added: exact Age/CLDR, alternate-orde
 
 Batch 09 (CI 48852690883 green first push) added: seeded-RNG no-signal (43,362 trials), bbox/H-bitmask/colour/geometric-pairing/normalization (census 0 changed)/wallet-z (>76k signed variants)/angular/third-position families dead (157,501 generated / ~95.7k unique scalar + 3,047 z); template ground-truth gate INVALID (empty templates.json, no glyph claims — transcription truth still open). Key hits still 0.
 Batch 10 (CI 48869482104 green; reds 48858911004/48861352489 seat 091 meta count, 48864285388 seat 093 permutation, 48866366662 seat 093 count) added: quoted context RECOVERED (seat 091, SMF wap2: "third one" = meta-clue phrase third step-clue; pages 3-7 census complete, author census 17, "This is a hint." follows c=d/k post); prior-script transfer/bitrev-Gray/matrix/name-rank/class-rep-glyph/ZWJ-segment/ink-coverage/three-artifact/prime-modulus families dead (143,589 generated / 122,378 unique). Key hits still 0.
+Batch 11 (CI 48876328033 green first push) added: meta steps/third-step/params, c-role core + sel9/arm/H, second-difference, ZWJ segment-head, edit-distance and recurrence-gap families dead in k/d/c roles (163,217 generated / 90,257 unique); phrase shape corrected to 6-8-3/17 letters; template gate still invalid with pinned licensed sources + rerun contract (seat 106). Key hits still 0.
 
 ## The one hard oracle
 
