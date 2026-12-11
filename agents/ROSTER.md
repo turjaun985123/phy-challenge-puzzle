@@ -171,3 +171,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 108 | `experiments/108-zwj-segment-head/` | ZWJ segment-head/tail streams |
 | 109 | `experiments/109-adjacent-edit-distance/` | Adjacent-row edit-distance streams |
 | 110 | `experiments/110-synthesis-batch12/` | Synthesis, recurrence-gap family, rank Batch 12 |
+
+## Batch 12 (seats 111–120, standing order "dont stop until its solved", 2026-12-11)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 111 | `experiments/111-c-role-h-residue/` | c-role H-selector/H-bitmask residue |
+| 112 | `experiments/112-meta-arm-interleavings/` | Meta-letter-indexed arm interleavings |
+| 113 | `experiments/113-human-adjudication-sheet/` | Human adjudication sheet, suspect rows |
+| 114 | `experiments/114-second-transcription/` | Second transcription fetch/diff |
+| 115 | `experiments/115-author-pack-v2/` | Author pack Q1-Q11 post-ready v2 (draft only) |
+| 116 | `experiments/116-wap2-op-z/` | wap2 OP reconstruction z lane |
+| 117 | `experiments/117-grey-entropy-streams/` | Per-cell distinct-grey/grey-entropy streams |
+| 118 | `experiments/118-name-token-length/` | Name token-length stream |
+| 119 | `experiments/119-coin-tick-census/` | Coin tick alignment census |
+| 120 | `experiments/120-synthesis-batch13/` | Synthesis, meta/c criteria, rank Batch 13 |
