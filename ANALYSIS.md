@@ -118,3 +118,31 @@
   emojis sit on arm A (p=2^-9 if uniform); H on-curve+32-byte length costs
   author ~33 rejection tries; sel9-transform and arm-A assembly families
   survive, fold/bit families are transcription-error-fragile.
+
+## Batch 03 results (CI run 48829006570, green, head 05ffee0; first push 48827718548 red seat 026 count assert, fix round 48828322985 red seat 030 hex, fix green)
+
+- **Key hits: 0** across ~97k headline attempts (028 relation evaluations
+  681k counted separately). Still UNSOLVED.
+- **Sel9/arm-A/strided/s-permutation families dead (021/022/023/026/027):**
+  sel9 transforms 5,517 unique; 162 one-error perturbations x 8 assemblies
+  (1,304 scalars, exact-H uniqueness holds); arm-A assemblies 8,112 unique;
+  strided/diagonal/golden/prime/bit-plane/nibble 11,086 unique; s-permutation
+  1,337 unique — all hits=0 as k and d, conditional on transcription.
+- **Word-level z dead (025):** 17,665 unique word-substitution texts,
+  hits=0. Cumulative signed-bytes dead space now >54k variants.
+- **Filler checksum refuted (028):** 2,262 relations, real score 295 bits
+  vs controls up to 422, strong=0, notable=False; 558 exploitation
+  candidates hits=0.
+- **Tone histograms dead (029):** pre-registered gate no_signal
+  (cross-fit acc 0.259, perm p=0.070); grey shape does not encode CSV tone
+  either. 733 candidates hits=0.
+- **Glyph shape re-ID pipeline invalid (024):** same-tier distance ratio
+  ~0.99 vs all-pairs, LOO NN accuracy 0.014-0.026, permutation control
+  indistinguishable — descriptors/cell assignment do not identify glyphs;
+  contradiction flags are not evidence. Transcription truth still open.
+- **Arm-A sampling fingerprint strengthened (030):** rejection simulation
+  30k samples/pool: arm-A pool expected tries 34.3, all-256 pool 35.2 but
+  only 1/852 unrestricted successes all-odd. Author plausibly sampled
+  9 arm-A positions until len-32 + on-curve; H = reading-rules checkpoint,
+  k assembled elsewhere (mirror/gaps/lengths channels survive grid).
+  795 new candidates hits=0.

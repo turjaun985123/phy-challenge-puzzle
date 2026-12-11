@@ -13,6 +13,7 @@ the community inside-out point is reproduced byte-for-byte from the
 transcription (seat 003), and the PGP hint decrypts with password
 `already mentioned` to plaintext `2e0a` (`.\n`), MDC-verified (seat 007).
 Batch 02 (CI 48826032648 green) added: signed bytes still unrecovered after >36k variants, all contiguous k-stream windows dead, meta-clue closed as bait, spiral geometry pixel-confirmed (in-out order), tone-vs-grey correlation chance-level. Key hits still 0.
+Batch 03 (CI 48829006570 green) added: sel9-transform/error, arm-A, strided, s-permutation, word-level-z (>54k signed variants), filler-checksum and tone-histogram families all dead; glyph shape re-ID pipeline invalid; arm-A rejection-sampling fingerprint strengthened (1/852 unrestricted successes all-odd). Key hits still 0. Standing order: batches continue until solved.
 
 ## The one hard oracle
 
