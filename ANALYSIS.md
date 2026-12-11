@@ -172,3 +172,28 @@
   conditional on dead list (4/15 elements unassigned: headline market
   sentence, date, coin, cracking face); 1,058 new candidates hits=0.
   Batch 05 ranking in experiments/040 FINDINGS.
+
+## Batch 05 results (CI run 48833894758, green first push, head 4851453)
+
+- **Key hits: 0.** Still UNSOLVED. Scalar/variant attempts ~84k unique
+  (047 MITM neighbourhood 35,056,500 combos counted separately).
+- **SMF/forum z dead (041):** 10,013 generated / 9,791 unique SMF-pipeline
+  variants, hits=0. Cumulative signed-bytes dead space now >64k.
+- **Ground truth census (042):** geometry fit covered 197/256 (below its
+  200 trust gate, unscored); arm-A suspect>=2 rows: 2, watch 14, clean 112;
+  sel9 suspect 0 / watch 1 / clean 8; tone concordance 0.329 (below chance).
+  Repair assemblies 279 generated / 326 unique, hits=0. No glyph ID claimed.
+- **Pair bits (043), metadata (044), point-algebra k (045), modal/centre
+  grey (046), phrase spec (048), aggregate streams (050) dead:** unique
+  6,590 / 6,902 / 10,021 / 6,993 / 6,190 / 1,263, all hits=0. Exact-Age and
+  exact-CLDR channels remain untested (044 proxies only).
+- **MITM error-tolerant dead (047):** 35,056,500 combos — sel9 assemblies
+  dead under every simultaneous tone/gender error pattern in alphabet;
+  suspect-row neighbourhoods in arm/full assemblies also hits=0.
+- **Author corpus (049):** prior 80-bit challenge = 80-bit chunk embedded
+  at bit shift 361 in 511-bit integer; 6 predictions PASS vs anchors,
+  embed/affine families 9,528 unique hits=0; exact-bytes-recoverable
+  prediction in tension with >64k dead variants.
+- **Synthesis (050):** strict no-useless-info stays falsified (4/15
+  unassigned); author-question + park pack drafted, author NOT contacted;
+  Batch 06 ranking in experiments/050 FINDINGS.
