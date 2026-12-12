@@ -125,8 +125,8 @@ def main():
     for text in (go_nogo, findings):
         assert "DRAFT ONLY" in text
         assert "DO NOT POST" in text
-        assert "nobody was contacted" in text.lower()
-        assert "nothing posted" in text.lower()
+        assert "nobody was contacted" in squash(text).lower()
+        assert "nothing posted" in squash(text).lower()
 
     assert "Recommendation: GO" in go_nogo
     for option in OPTIONS:
