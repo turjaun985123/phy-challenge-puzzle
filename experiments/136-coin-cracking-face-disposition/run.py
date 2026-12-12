@@ -1104,13 +1104,15 @@ def synthetic_controls():
             "planted 34-cycle detector control"
     amp = fourier_amp_m(smoothed, 34)
     assert amp > 0.005, "planted amp34 control"
-    impulses = [1.0] * BINS
+    # Tiny m=2 dither: without it most background bins share one
+    # exact detrended value, MAD sigma is 0 and detect_peaks
+    # returns no peaks at all (CI 48909893106/48912324361).
+    impulses = [1.0 + 0.0001 * math.cos(2.0 * math.pi * 2 * k / BINS)
+                for k in range(BINS)]
     for i in range(34):
         impulses[int(round(i * BINS / 34.0)) % BINS] += 0.02
     peaks, _sigma = detect_peaks(detrend_smooth(impulses), 1, 4.0)
-    # Background plateau edges can add peaks above a near-zero MAD
-    # sigma; the control is recovery of all 34 planted ticks.
-    assert len(peaks) >= 34, "planted impulse-tick control at 4 sigma"
+    assert len(peaks) == 34, "planted impulse-tick control at 4 sigma"
     shading = [1.0 + 0.05 * math.cos(2.0 * math.pi * 2 * k / BINS)
                for k in range(BINS)]
     smooth_shading = detrend_smooth(shading)
