@@ -28,6 +28,8 @@ Batch 12 (CI 48884705933 green first push) added: **EXACT SIGNED TEXT RECOVERED*
 
 Batch 13 (CI 48898206923 green; red 48893608302 seat 128 header) added: meta op-triple exhaustion RETIRES meta as steps-exhausted within declared 25-op set (121: 22,385/9,249), z-uniqueness certificate total_distinct_recovering=1 in scope (124), z-algebra/transcription-diff/class-key/P1-sim/second-channel/exact-z-selection families dead (91,898 generated / 41,266 unique scalar + 5,243 unique z), grey/coin/name NO_SIGNAL certificate (129), author pack Q4 answered, short post Q10b+Q11 unposted (125). Key hits still 0.
 
+Batch 14 (CI 48918456867 green; reds seat 132 rotations, 136 impulse control, 140 needle) added: transcription truth NOT established, template gate invalid (131); coin+cracking-face RETIRE_AS_FLAVOUR_BOTH certificate (136); arm-B correspondence closure, no named bounded correspondence remains (137: 15,222/11,510); P1-sim-v3/z-selection-expansion/alt-transcription/construction-algebra/joint-arm-bit families dead (33,198 generated / 27,058 unique); image assignment STABLE, no-gate certificate (139); author short pack Q10b/Q11/Q7/Q5 unposted (135). Key hits still 0.
+
 ## The one hard oracle
 
 Compressed pubkey recovered from the corrected signature:

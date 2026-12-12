@@ -435,3 +435,39 @@
   face; headline/date/separator/extra-LF z-assigned), pipelines
   P1 > P5 > P6-d, park not triggered (standing order overrides),
   Batch 14 ranking in experiments/130 FINDINGS.
+
+## Batch 14 results (CI run 48918456867, green, head e5e4a6c; reds 48906947557 seat 132 rotations, 48909893106/48912324361 seat 136 impulse control, 48915781908 seat 140 needle; all 140 experiments ran)
+
+- **Key hits: 0. Still UNSOLVED.** 33,198 generated / 27,058 unique
+  scalar checks.
+- **Transcription truth still NOT established (131):** template gate
+  invalid (coverage/anchor/human-verdict gates fail; 17 gates pass,
+  5 fail), glyph_claims=0, generated=0. Diff-kind/tier gates also
+  fail on row 9 classification; sel9 diff only row 171 stands.
+- **Coin + cracking face RETIRE_AS_FLAVOUR_BOTH (136):** new rim
+  signals (edge_sat/edge_dark/grad_mag/rb_balance) no primary
+  detector, coin gate fail, coin_generated=0; cracking-face forms
+  556 generated / 394 unique hits=0; certificate revival only via
+  author input or new named signal. Pointer readings not retired.
+- **Arm-B correspondence closure (137):** residuals 15,222
+  generated / 11,510 unique hits=0; no named bounded arm
+  correspondence remains (tested-dead, run here, retired, blocked,
+  or unbounded) — P5 falsifier discharged, P1 elsewhere cannot
+  silently mean arm B.
+- **Dead families:** P1 sim v3 rest windows/fold/stride/segment/
+  shifts (132: 2,428/2,424, exact-z construction orders simulated),
+  exact-z selection expansion (133: 1,136/698 — z-selection lane
+  closes with seat 130), alternate-transcription core rerun
+  (134: 1,294/1,126, author sel9 body 31 bytes not H),
+  construction-order algebra (138: 12,312 equations, 12,338
+  generated / 10,794 unique), joint arm-bit z selection
+  (140: 224/112) — all hits=0.
+- **Gated/pack seats:** image-channel assignment v2 STABLE,
+  covered 252/256, 6 channels gated=0, NO_GATE_CERTIFICATE,
+  generated=0 (139); author short pack Q10b/Q11/Q7/Q5 post-ready,
+  Q4/Q10 struck answered, generated=0, NOT posted (135).
+- **Synthesis (140):** meta RETIRED_STEPS_EXHAUSTED final, c retired,
+  unassigned 2/15 now flavour-certified conditional on 136 actual,
+  pipelines P1 > P5 > P6-d (P5 collapses toward P1 post-137),
+  park NOT triggered (standing order overrides), Batch 15 ranking
+  in experiments/140 FINDINGS, park re-eval seat 150 pre-registered.
