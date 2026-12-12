@@ -1145,7 +1145,10 @@ def main():
 
     # Reverse: every ANALYSIS bullet mapped exactly once,
     # every registry id claimed exactly once.
-    bullets = parse_bullets(analysis)
+    # Registry scope is through Batch 14; Batch 15+ results
+    # sections are seat 159 registry-v2 territory.
+    scoped = analysis.split("## Batch 15 results")[0]
+    bullets = parse_bullets(scoped)
     check(len(bullets) == 96, len(bullets))
     check(len(BULLET_MAP) == 96, len(BULLET_MAP))
     matched = [0] * len(bullets)
