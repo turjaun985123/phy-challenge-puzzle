@@ -30,6 +30,8 @@ Batch 13 (CI 48898206923 green; red 48893608302 seat 128 header) added: meta op-
 
 Batch 14 (CI 48918456867 green; reds seat 132 rotations, 136 impulse control, 140 needle) added: transcription truth NOT established, template gate invalid (131); coin+cracking-face RETIRE_AS_FLAVOUR_BOTH certificate (136); arm-B correspondence closure, no named bounded correspondence remains (137: 15,222/11,510); P1-sim-v3/z-selection-expansion/alt-transcription/construction-algebra/joint-arm-bit families dead (33,198 generated / 27,058 unique); image assignment STABLE, no-gate certificate (139); author short pack Q10b/Q11/Q7/Q5 unposted (135). Key hits still 0.
 
+Batch 15 (CI 48941992676 green; reds 48924651408 seat 141 needle wrap, 48926862350 seat 142 pair-tail trim, 48930074115 seats 145/146 exact-text slices, 48933205897 seat 146 rest2 slice, 48935820477 seat 146 stride count, 48938974482 seat 146 filter count) added: author-pack GO_POST_SHORT recommendation, draft only unposted (141); independent-transcription contract executable, gate invalid artifact absent, truth NOT established (142); P1 elsewhere named locations exhausted/certified 19 rows (143: 11,670/9,620); joint arm-bit expansion dead (144: 704/352); prior-puzzle transfer v2 dead, lane retires absent script (145: 7,761/7,629); complement checkpoint rate null 151/295 on-curve vs 147.5 expected, oracle dead (146); equivalence certificate + tone_vs_gender form dead (147: 5,232/3,432); flavour final certificate strict falsified 2/15 (148); dead-list registry 131 entries machine-checked (149); synthesis park NOT triggered, P1>P6-d, Batch 16 ranked (150: 120/88). Key hits still 0.
+
 ## The one hard oracle
 
 Compressed pubkey recovered from the corrected signature:

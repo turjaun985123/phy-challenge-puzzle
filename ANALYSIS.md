@@ -471,3 +471,31 @@
   pipelines P1 > P5 > P6-d (P5 collapses toward P1 post-137),
   park NOT triggered (standing order overrides), Batch 15 ranking
   in experiments/140 FINDINGS, park re-eval seat 150 pre-registered.
+
+## Batch 15 results (CI run 48941992676, green, head e410536; reds 48924651408 seat 141 needle, 48926862350 seat 142 trim, 48930074115 seats 145/146 slices, 48933205897 seat 146 rest2, 48935820477 seat 146 stride count, 48938974482 seat 146 filters; all 150 experiments ran)
+
+- **Key hits: 0. Still UNSOLVED.** ~27,901 generated / ~23,535 unique
+  scalar checks (146 subset trials 11,049 + controls 4,000 separate).
+- **Author pack GO (141):** recommendation GO_POST_SHORT, 5 questions
+  (Q10b/Q11/Q7/Q5/Q9), options priced, draft only, NOT posted.
+- **Independent transcription gate invalid (142):** contract + diff
+  engine executable, artifact absent, gates 3 pass/8 fail,
+  transcription_truth=NOT_ESTABLISHED, generated=0.
+- **P1 elsewhere exhaustion (143):** 19 named rows, 6 run residuals
+  11,670/9,620 hits=0, 13 certified; elsewhere survives only unnamed,
+  author Q7, or transcription diff.
+- **Dead families:** joint arm-bit expansion (144: 704/352),
+  prior-puzzle transfer v2 text/z flanks (145: 7,761/7,629, lane
+  retires absent script retrieval), complement checkpoint oracle
+  (146: 151 candidates, on-curve 151/295 vs 147.5 expected null,
+  2,414 unique scalars), tone_vs_gender equivalence form
+  (147: 5,232/3,432; distinct=163), known-quantity faro/bit-transpose
+  permutations (150: 120/88) — all hits=0.
+- **Certificates:** equivalence sensitivity registry 19 families
+  revival rules R1-R4 (147); flavour final, strict no-useless
+  FALSIFIED by 2/15, unassigned_strict 0/15 (148, generated=0);
+  dead-list registry 131 entries, 1,226 checks, discrepancies
+  X1-X11 pinned not fixed (149, generated=0).
+- **Synthesis (150):** pipelines P1 > P6-d, P5 collapsed into P1,
+  park NOT triggered under pre-registered triggers (standing order
+  overrides), Batch 16 ranking in experiments/150 FINDINGS.
