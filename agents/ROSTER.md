@@ -216,3 +216,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 138 | `experiments/138-construction-order-algebra-exact-z/` | Construction-order algebra with exact z |
 | 139 | `experiments/139-image-channel-gated-residual/` | Image-channel gated residual, cell-assignment v2 |
 | 140 | `experiments/140-synthesis-batch15/` | Synthesis, park re-eval, rank Batch 15 |
+
+## Batch 15 (seats 141–150, standing order "dont stop until its solved", 2026-12-12; exact z known, meta/c retired, flavour certified)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 141 | `experiments/141-author-pack-go-nogo/` | Author pack posting go/no-go (draft only) |
+| 142 | `experiments/142-independent-transcription/` | Independent transcription, second renderer stack, honest gate |
+| 143 | `experiments/143-p1-elsewhere-exhaustion/` | P1 elsewhere named-location exhaustion |
+| 144 | `experiments/144-joint-arm-bit-expansion/` | Joint arm-bit selector expansion, gated |
+| 145 | `experiments/145-construction-archaeology-v2/` | Construction script archaeology, prior transfer v2 |
+| 146 | `experiments/146-sel9-complement-checkpoint/` | Sel9 complement checkpoint search, bounded |
+| 147 | `experiments/147-equivalence-certificate/` | Equivalence normalization ground-truth certificate |
+| 148 | `experiments/148-flavour-final-certificate/` | Flavour disposition final certificate |
+| 149 | `experiments/149-dead-list-registry/` | Dead-list audit + revival-gate registry |
+| 150 | `experiments/150-synthesis-batch16/` | Synthesis, park triggers, rank Batch 16 |
