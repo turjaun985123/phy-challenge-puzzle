@@ -532,7 +532,7 @@ def family_rest_fold(streams):
     # 16 bases x 6 rotations x 2 byte orders.
     rotations = sorted(set([b % 32 for b in S_BYTES] +
                            [9, sum(S_BYTES) % 32]))
-    assert rotations == [9, 11, 13, 17, 27, 29]
+    assert rotations == [1, 9, 11, 17, 25, 27]
     for name, stream in streams:
         for op in ("xor", "add", "alt_sub"):
             offer_bytes("rest_fold_block_" + op,
