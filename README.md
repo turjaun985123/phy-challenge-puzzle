@@ -26,6 +26,8 @@ Batch 11 (CI 48876328033 green first push) added: meta steps/third-step/params, 
 
 Batch 12 (CI 48884705933 green first push) added: **EXACT SIGNED TEXT RECOVERED** (seat 116 wap2 reconstruction, four blank-line joins, no trailing newline, recovers target pubkey — exact z known); second transcription diffed 246/256 identical (114, same author); c-role H-residue/meta interleavings/grey-entropy/token-length/cross-arm families dead (100,294 generated / 67,354 unique scalar + 5,211 z); coin tick gate fail, author pack v2 ready unposted. Key hits still 0.
 
+Batch 13 (CI 48898206923 green; red 48893608302 seat 128 header) added: meta op-triple exhaustion RETIRES meta as steps-exhausted within declared 25-op set (121: 22,385/9,249), z-uniqueness certificate total_distinct_recovering=1 in scope (124), z-algebra/transcription-diff/class-key/P1-sim/second-channel/exact-z-selection families dead (91,898 generated / 41,266 unique scalar + 5,243 unique z), grey/coin/name NO_SIGNAL certificate (129), author pack Q4 answered, short post Q10b+Q11 unposted (125). Key hits still 0.
+
 ## The one hard oracle
 
 Compressed pubkey recovered from the corrected signature:

@@ -405,3 +405,33 @@
   park not triggered, standing order overrides. Batch 13 ranking
   in experiments/120 FINDINGS — note 116 z recovery postdates it
   and should re-aim seats 124/128.
+
+## Batch 13 results (CI run 48898206923, green, head 646ad8f; red 48893608302 seat 128 SEIPD header 0x37; all 130 experiments ran)
+
+- **Key hits: 0. Still UNSOLVED.** 91,898 generated / 41,266 unique
+  scalar checks + 5,323 generated / 5,243 unique z variants.
+- **Meta RETIRED as steps-exhausted (121):** declared 25-op set,
+  triple space 15,625 + typed 6,760 = 22,385 generated / 9,249
+  unique, k/d/c hits=0. Scope: declared ops/surfaces/BE/assemblies
+  only; revival needs op outside set or author Q10b.
+- **z-uniqueness certificate (124):** 5,323 generated / 5,243 unique
+  residual variants, known_hit=1, equiv_distinct=0, new_hits=0,
+  total_distinct_recovering=1 within axes a-k.
+- **Dead families:** z-exploitation algebra cross-role/affine/pair/
+  triple (122: 12,262/11,875, pair_zero=0 triple_zero=0),
+  transcription-diff reruns (123: 38,054/9,656, H keep 13/break 4
+  via row 171 FE0F), cross-arm 153/129 class-key gated pass
+  (126: 1,552/1,552), P1 sim v2 rest-of-arm-A + neighbour shifts
+  (127: 2,278/2,156, 131,000 sim trials), second-channel residuals
+  (128: 9,692/6,594, closure conditional on dead list), exact-z
+  selection/algebra (130: 352/184) — all hits=0.
+- **Signal gates (129):** NO_SIGNAL_CERTIFICATE, 9 channels,
+  24 tests, 15,992 permutation shuffles, gated=0, generated=0.
+  Grey/coin/name measurement retired-as-data at these gates.
+- **Author pack (125):** Q4 answered by record (116) beside Q10;
+  12 entries / 10 live, short post = Q10b+Q11, defer-after-121
+  recommended, NOT posted.
+- **Synthesis (130):** unassigned 4/15 -> 2/15 (coin, cracking
+  face; headline/date/separator/extra-LF z-assigned), pipelines
+  P1 > P5 > P6-d, park not triggered (standing order overrides),
+  Batch 14 ranking in experiments/130 FINDINGS.
