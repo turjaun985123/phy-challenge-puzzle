@@ -96,7 +96,7 @@ def exact_signed_text():
     assert rest.count("minimal structure. ") == 1
     j = rest.index("minimal structure. ")
     p1 = rest[:j + len("minimal structure.")]
-    rest2 = rest[j + len("minimal structure."):]
+    rest2 = rest[j + len("minimal structure. "):]
     assert rest2.startswith(SEP + " ")
     rest3 = rest2[len(SEP) + 1:]
     assert rest3.count("since 2022 ") == 1
