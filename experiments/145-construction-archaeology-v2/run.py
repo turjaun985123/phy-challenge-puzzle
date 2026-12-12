@@ -76,7 +76,7 @@ def exact_signed_text():
     assert base.count("would allow online ") == 1
     i = base.index("would allow online ")
     p0 = base[:i + len("would allow online")]
-    rest = base[i + len("would allow online"):]
+    rest = base[i + len("would allow online "):]
     assert rest.count("minimal structure. ") == 1
     j = rest.index("minimal structure. ")
     p1 = rest[:j + len("minimal structure.")]
@@ -86,7 +86,7 @@ def exact_signed_text():
     assert rest3.count("since 2022 ") == 1
     k = rest3.index("since 2022 ")
     head = rest3[:k + len("since 2022")]
-    tail = rest3[k + len("since 2022"):]
+    tail = rest3[k + len("since 2022 "):]
     assert p0.endswith("online") and p1.startswith("payments")
     assert head.startswith("The kTimesG 2026/06/05 Bitcoin")
     assert tail.startswith("looks bad") and tail.endswith("no hashing.")
