@@ -187,7 +187,7 @@ def anchors():
                    "Meta RETIRED as steps-exhausted (121):",
                    "triple space 15,625 + typed 6,760 = 22,385 "
                    "generated / 9,249",
-                   "z-uniqueness certificate (124): 5,323 generated "
+                   "**z-uniqueness certificate (124):** 5,323 generated "
                    "/ 5,243 unique",
                    "known_hit=1, equiv_distinct=0, new_hits=0,",
                    "z-exploitation algebra cross-role/affine/pair/",
@@ -197,7 +197,7 @@ def anchors():
                    "second-channel residuals",
                    "exact-z\n  selection/algebra (130: 352/184)",
                    "NO_SIGNAL_CERTIFICATE, 9 channels,",
-                   "Author pack (125): Q4 answered by record (116) "
+                   "**Author pack (125):** Q4 answered by record (116) "
                    "beside Q10;",
                    "12 entries / 10 live, short post = Q10b+Q11, "
                    "defer-after-121",
