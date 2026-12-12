@@ -201,3 +201,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 128 | `experiments/128-second-channel-closure-audit/` | Second-channel inventory closure audit |
 | 129 | `experiments/129-signal-gated-residuals/` | Grey/coin/name signal-gated residuals |
 | 130 | `experiments/130-synthesis-batch14/` | Synthesis, park re-eval, rank Batch 14 |
+
+## Batch 14 (seats 131–140, standing order "dont stop until its solved", 2026-12-12; exact z known, meta/c retired)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 131 | `experiments/131-transcription-truth-execution/` | Transcription truth execution, template gate honest |
+| 132 | `experiments/132-p1-simulation-v3-exact-z/` | P1 simulation v3 with exact z |
+| 133 | `experiments/133-exact-z-selection-expansion/` | Exact-z selection expansion, gated named forms |
+| 134 | `experiments/134-alternate-transcription-core-rerun/` | Alternate-transcription (114 CSV) core rerun |
+| 135 | `experiments/135-author-pack-short-posting/` | Author pack short posting pack (draft only) |
+| 136 | `experiments/136-coin-cracking-face-disposition/` | Coin/cracking-face disposition certificate |
+| 137 | `experiments/137-arm-b-correspondence-closure/` | Arm-B correspondence closure certificate |
+| 138 | `experiments/138-construction-order-algebra-exact-z/` | Construction-order algebra with exact z |
+| 139 | `experiments/139-image-channel-gated-residual/` | Image-channel gated residual, cell-assignment v2 |
+| 140 | `experiments/140-synthesis-batch15/` | Synthesis, park re-eval, rank Batch 15 |
