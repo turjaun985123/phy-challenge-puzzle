@@ -217,10 +217,10 @@ def trim_pair_tail(ours, theirs):
     """Return (ours, theirs, is_pair_tail) with a bunny-ears
     pair tail trimmed from whichever side carries it."""
     if len(ours) >= 2 and ours[-2:] == PAIR_TAIL \
-            and theirs == ours[:-2]:
+            and len(theirs) == len(ours) - 2:
         return ours[:-2], theirs, True
     if len(theirs) >= 2 and theirs[-2:] == PAIR_TAIL \
-            and ours == theirs[:-2]:
+            and len(ours) == len(theirs) - 2:
         return ours, theirs[:-2], True
     return ours, theirs, False
 
