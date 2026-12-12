@@ -231,3 +231,18 @@ label community claims as claims, grep scripts for keyword-kwarg traps
 | 148 | `experiments/148-flavour-final-certificate/` | Flavour disposition final certificate |
 | 149 | `experiments/149-dead-list-registry/` | Dead-list audit + revival-gate registry |
 | 150 | `experiments/150-synthesis-batch16/` | Synthesis, park triggers, rank Batch 16 |
+
+## Batch 16 (seats 151–160, standing order "dont stop until its solved", 2026-12-12; exact z known, meta/c retired)
+
+| Seat | Directory | Mission |
+|---|---|---|
+| 151 | `experiments/151-author-pack-silence-protocol/` | Author pack silence protocol (draft only, owner-gated) |
+| 152 | `experiments/152-transcription-truth-unblock/` | Transcription truth unblock execution, honest gate |
+| 153 | `experiments/153-p1-simulation-v4-fingerprint/` | P1 simulation v4 fingerprint fit |
+| 154 | `experiments/154-second-checkpoint-absence/` | Second-checkpoint absence certificate, gated |
+| 155 | `experiments/155-known-quantity-permutation-expansion/` | Known-quantity permutation expansion, gated |
+| 156 | `experiments/156-normalization-sensitivity-closure/` | Normalization sensitivity exploitation/closure |
+| 157 | `experiments/157-prior-puzzle-step-map-residual/` | Prior-puzzle step-map residual/corpus certificate |
+| 158 | `experiments/158-png-encoder-fingerprint/` | PNG encoder fingerprint re-encode test |
+| 159 | `experiments/159-dead-list-registry-v2/` | Dead-list registry v2 + revival audit |
+| 160 | `experiments/160-synthesis-batch17/` | Synthesis, park re-eval, rank Batch 17 |
