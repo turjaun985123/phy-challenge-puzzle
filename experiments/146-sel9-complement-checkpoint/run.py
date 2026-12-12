@@ -23,7 +23,7 @@ Pre-registered rule families (generated counts exact by
 construction, asserted):
   stride_pool   circular strides in pool order, all starts,
                 steps in {1,2,3,5,7,9,11,13,17,19,23,29,31}
-                coprime to pool length, both directions: 5946
+                coprime to pool length, both directions: 5690
   byte_source   8 selector byte streams (r, z, H body, Q x,
                 r^z, r^H, z^H, bytewise r+z) x 32 windows
                 (24 consecutive 9-byte, 8 stride-3) x 4 mappings
@@ -40,7 +40,7 @@ construction, asserted):
                 sel9 gaps (position space and pool space) and
                 the s bytes as pool steps (s order, sorted),
                 both directions: 1976
-Rule generated total at most 11329. Plus 4000 deterministic LCG
+Rule generated total at most 11073. Plus 4000 deterministic LCG
 control subsets (2000 per pool) measuring the base rate; controls
 are never oracle-checked and never candidates.
 
@@ -288,7 +288,7 @@ def gen_stride_pool():
                               for i in range(9)]
                     record("stride_pool", name, subset)
                     total += 1
-    assert total == 5946, total
+    assert total == 5690, total
     return total
 
 
@@ -516,7 +516,7 @@ def main():
     generated += gen_sel_transform()
     generated += gen_class_rules()
     generated += gen_gap_walk()
-    assert generated <= 11329, generated
+    assert generated <= 11073, generated
     for family in sorted(FAMILY_STATS):
         st = FAMILY_STATS[family]
         print("family=%s generated=%d valid_trials=%d invalid=%d"
