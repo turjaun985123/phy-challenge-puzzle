@@ -56,10 +56,10 @@ ranking line for this seat in its FINDINGS.md.
 | `stride_pool` | Circular strides in pool order: every start, steps {1,2,3,5,7,9,11,13,17,19,23,29,31} coprime to pool length (11 steps for 119=7·17, 12 for 128 (step 2 not coprime)), both directions, 9 rows | 119·11·2 + 128·12·2 = **5,690** |
 | `byte_source` | Selector streams `r`, `z`, H body, Q-x, `r^z`, `r^H`, `z^H`, bytewise `r+z` (8) × windows (24 consecutive 9-byte + 8 stride-3 = 32) × mappings (pool index mod len; arm index mod 128; parity-forced direct position; scaled pool index) × 2 pools. Landings on sel9 / outside the pool are invalid, never repaired | 8·32·4·2 = **2,048** |
 | `sel_transform` | Sel9 translations, xor masks, reflections (256 each, position 0 read as 256) and multiplications mod 257 (255), classified into Acomp / B / out-of-pool; sel9 itself excluded | **1,023** |
-| `class_rules` | 28 row-class filters (codepoint length 1–8; tone presence and each of 5 tones; ZWJ/VS16/gender presence and absence; name-length parity/mod-3; first-low-byte parity; last-low-byte modifier/plain) × 6 picks (first 9, last 9, evenly spaced, step 2/3/5) × 2 pools, generated only where the class has ≥9 rows | **≤ 336** (printed) |
+| `class_rules` | 30 row-class filters (codepoint length 1–8; tone presence and each of 5 tones; ZWJ/VS16/gender presence and absence; name-length parity/mod-3; first-low-byte parity; last-low-byte modifier/plain) × 6 picks (first 9, last 9, evenly spaced, step 2/3/5) × 2 pools, generated only where the class has ≥9 rows | **≤ 360** (printed) |
 | `gap_walk` | Walks from every pool row, both directions: sel9 internal gaps (30,2,48,46,24,10,6,40) in position space and halved in pool-index space; `s` bytes as pool steps in `s` order and sorted order | 247·4·2 = **1,976** |
 
-Rule-generated total **≤ 11,073** (asserted; exact printed).
+Rule-generated total **≤ 11,097** (asserted; exact printed).
 Trials are deduplicated by (pool, sorted positions); multiplicity
 and the set of generating families are kept per unique subset.
 
@@ -127,10 +127,10 @@ nothing; only a hit or a rate anomaly would.
   of "found checkpoints".
 - **Absence is not certified.** The full subset space is
   C(119,9) / C(128,9), order ~10¹³ each **[INFERENCE, estimate]**;
-  ≤11,073 rule trials cover only the pre-registered rules above.
+  ≤11,097 rule trials cover only the pre-registered rules above.
   A negative closes a second checkpoint *under these rules* and
   nothing wider. Gap rotations, other selector streams/mappings,
-  and class definitions outside the 28 filters remain untested by
+  and class definitions outside the 30 filters remain untested by
   construction.
 - **No repair, no post-hoc rules.** Invalid landings (sel9 rows,
   duplicates, out-of-pool) are counted invalid; mappings were
@@ -156,7 +156,7 @@ nothing; only a hit or a rate anomaly would.
 ## Expected result
 
 `hits=0`, `notable=0`, on-curve ≈ eligible/2 in both rules and
-controls, exit 0, well under the CI budget (≤11,073 rule trials +
+controls, exit 0, well under the CI budget (≤11,097 rule trials +
 4,000 controls, ≤8,000 oracle multiplications). If CI instead
 prints a `HIT`, that family/role is the lead and goes to the
 coordinator before any extension; if the on-curve rate deviates

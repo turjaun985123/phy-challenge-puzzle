@@ -33,14 +33,14 @@ construction, asserted):
   sel_transform translations, xor masks, reflections of sel9
                 (256 each) and multiplications mod 257 (255),
                 classified by pool: 1023
-  class_rules   28 row-class filters x 6 picks x 2 pools,
+  class_rules   30 row-class filters x 6 picks x 2 pools,
                 generated only where the class has >= 9 rows:
-                at most 336
+                at most 360
   gap_walk      walks from every pool row using the 8 internal
                 sel9 gaps (position space and pool space) and
                 the s bytes as pool steps (s order, sorted),
                 both directions: 1976
-Rule generated total at most 11073. Plus 4000 deterministic LCG
+Rule generated total at most 11097. Plus 4000 deterministic LCG
 control subsets (2000 per pool) measuring the base rate; controls
 are never oracle-checked and never candidates.
 
@@ -401,7 +401,7 @@ def class_filters():
                     lambda r: (r[2][-1] & 0xFF) in modifier_last))
     filters.append(("lastlow_plain",
                     lambda r: (r[2][-1] & 0xFF) not in modifier_last))
-    assert len(filters) == 28, len(filters)
+    assert len(filters) == 30, len(filters)
     return filters
 
 
@@ -421,7 +421,7 @@ def gen_class_rules():
             for subset in picks:
                 record("class_rules", name, subset)
                 total += 1
-    assert total <= 336, total
+    assert total <= 360, total
     return total
 
 
@@ -516,7 +516,7 @@ def main():
     generated += gen_sel_transform()
     generated += gen_class_rules()
     generated += gen_gap_walk()
-    assert generated <= 11073, generated
+    assert generated <= 11097, generated
     for family in sorted(FAMILY_STATS):
         st = FAMILY_STATS[family]
         print("family=%s generated=%d valid_trials=%d invalid=%d"
